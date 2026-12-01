@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="900" viewBox="0 0 1600 900" role="img"><title>Build work you can reuse</title><desc>One checked method branches into repeated uses beside an unticked illustrative average-cost curve. Reuse a checked method. The caption identifies a fixed setup cost spread across uses; no observations or universal cost relationship are claimed.</desc>
+<rect x="0" y="0" width="1600" height="900" rx="0" fill="#f5f1e9" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="100" y="150" fill="#101b24" font-family="Arial, Helvetica, sans-serif" font-size="87" font-weight="700" text-anchor="start">Build work you can reuse</text>
+<rect x="150" y="375" width="190" height="245" rx="8" fill="#101b24" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="182.3" y1="455.85" x2="271.6" y2="455.85" fill="none" stroke="#f5f1e9" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="182.3" y1="492.6" x2="294.4" y2="492.6" fill="none" stroke="#f5f1e9" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="182.3" y1="529.35" x2="254.5" y2="529.35" fill="none" stroke="#f5f1e9" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="370" y1="497" x2="425" y2="497" fill="none" stroke="#62b5a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="425" y1="390" x2="425" y2="650" fill="none" stroke="#62b5a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="425" y1="395" x2="470" y2="395" fill="none" stroke="#62b5a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="470" y="350" width="78" height="100" rx="8" fill="#62b5a6" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="483.26" y1="383.0" x2="519.92" y2="383.0" fill="none" stroke="#f5f1e9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="483.26" y1="398.0" x2="529.28" y2="398.0" fill="none" stroke="#f5f1e9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="483.26" y1="413.0" x2="512.9" y2="413.0" fill="none" stroke="#f5f1e9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="425" y1="525" x2="470" y2="525" fill="none" stroke="#62b5a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="470" y="480" width="78" height="100" rx="8" fill="#62b5a6" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="483.26" y1="513.0" x2="519.92" y2="513.0" fill="none" stroke="#f5f1e9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="483.26" y1="528.0" x2="529.28" y2="528.0" fill="none" stroke="#f5f1e9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="483.26" y1="543.0" x2="512.9" y2="543.0" fill="none" stroke="#f5f1e9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="425" y1="655" x2="470" y2="655" fill="none" stroke="#62b5a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="470" y="610" width="78" height="100" rx="8" fill="#62b5a6" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="483.26" y1="643.0" x2="519.92" y2="643.0" fill="none" stroke="#f5f1e9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="483.26" y1="658.0" x2="529.28" y2="658.0" fill="none" stroke="#f5f1e9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="483.26" y1="673.0" x2="512.9" y2="673.0" fill="none" stroke="#f5f1e9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="100" y="775" fill="#101b24" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="400" text-anchor="start">Reuse a checked method</text>
+<line x1="790" y1="305" x2="790" y2="735" fill="none" stroke="#8d9ba7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="790" y1="735" x2="1470" y2="735" fill="none" stroke="#8d9ba7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="790" y="278" fill="#101b24" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="400" text-anchor="start">Average cost per use</text>
+<text x="1470" y="797" fill="#101b24" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="400" text-anchor="end">Reuse</text>
+<path d="M 825 360 C 868 500 885 555 970 615 C 1080 685 1265 698 1440 701" fill="none" stroke="#e65745" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="825" cy="360" r="11" fill="#e65745" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1440" cy="701" r="11" fill="#e65745" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="100" y="852" fill="#647079" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400" text-anchor="start">Illustration: a fixed setup cost spread across uses.</text>
+</svg>

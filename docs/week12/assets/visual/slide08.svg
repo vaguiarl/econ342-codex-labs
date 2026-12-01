@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="900" viewBox="0 0 1600 900" role="img"><title>Make collaboration easier</title><desc>Two people are connected through a clear question, a current file, and a next step. The graphic asks students to reduce coordination friction and make knowledge easier to share. Gravity is explicitly labelled as an analogy, not an empirical law of success.</desc>
+<rect x="0" y="0" width="1600" height="900" rx="0" fill="#f5f1e9" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="100" y="155" fill="#1e333f" font-family="Arial, Helvetica, sans-serif" font-size="85" font-weight="700" text-anchor="start">Make collaboration easier</text>
+<text x="100" y="255" fill="#61716f" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="400" text-anchor="start">Reduce coordination friction</text>
+<circle cx="215" cy="395" r="56" fill="#e65745" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="155" y="475" width="120" height="170" rx="50" fill="#e65745" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1385" cy="395" r="56" fill="#62b5a6" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1325" y="475" width="120" height="170" rx="50" fill="#62b5a6" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="310" y1="395" x2="590" y2="395" fill="none" stroke="#9baaa6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="1010" y1="395" x2="1290" y2="395" fill="none" stroke="#9baaa6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="310" cy="395" r="7" fill="#1e333f" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1290" cy="395" r="7" fill="#1e333f" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="800" y="410" fill="#1e333f" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700" text-anchor="middle">Clear question</text>
+<line x1="310" y1="505" x2="590" y2="505" fill="none" stroke="#9baaa6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="1010" y1="505" x2="1290" y2="505" fill="none" stroke="#9baaa6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="310" cy="505" r="7" fill="#1e333f" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1290" cy="505" r="7" fill="#1e333f" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="800" y="520" fill="#1e333f" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700" text-anchor="middle">Current file</text>
+<line x1="310" y1="615" x2="590" y2="615" fill="none" stroke="#9baaa6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="1010" y1="615" x2="1290" y2="615" fill="none" stroke="#9baaa6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="310" cy="615" r="7" fill="#1e333f" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1290" cy="615" r="7" fill="#1e333f" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="800" y="630" fill="#1e333f" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700" text-anchor="middle">Next step</text>
+<text x="800" y="770" fill="#1e333f" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="400" text-anchor="middle">Make knowledge easier to share.</text>
+<text x="100" y="855" fill="#61716f" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="400" text-anchor="start">Gravity is an analogy here.</text>
+</svg>

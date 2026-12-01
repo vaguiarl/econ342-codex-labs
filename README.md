@@ -30,6 +30,7 @@ click-to-expand visuals.
 | 7 | [Interactive class](https://vaguiarl.github.io/econ342-codex-labs/week07/) | [Study deck](https://vaguiarl.github.io/econ342-codex-labs/week07/study/) | Firm heterogeneity: exporter selection, entry, exit, and reallocation |
 | 8 | [Interactive class](https://vaguiarl.github.io/econ342-codex-labs/week08/) | [Study deck](https://vaguiarl.github.io/econ342-codex-labs/week08/study/) | Heckscher–Ohlin, Stolper–Samuelson, Canadian adjustment evidence, and the distribution of gains and losses |
 | 11 | [Interactive class](https://vaguiarl.github.io/econ342-codex-labs/week11/) | [Study deck](https://vaguiarl.github.io/econ342-codex-labs/week11/study/) | Trade, bargaining, and the cost of war; optional [Panama Canal experiment](https://vaguiarl.github.io/econ342-codex-labs/week11/model/) |
+| 12 | [Final lecture](https://vaguiarl.github.io/econ342-codex-labs/week12/) | [Principles companion](https://vaguiarl.github.io/econ342-codex-labs/week12/study/) | Academic principles for success; [anonymous projects showcase](https://vaguiarl.github.io/econ342-codex-labs/week12/projects/) connecting the opening survey to Canadian trade evidence |
 
 Week 6 assignment: [Market Scale, Political Size, and Canada's Future](https://vaguiarl.github.io/econ342-codex-labs/week06/econ342_scale_nations_ai_assignment.pdf)
 

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="900" viewBox="0 0 1600 900" role="img"><title>Pay the entry cost</title><desc>A staircase highlights its first step. One small, checkable result, such as one checked table or one worked problem, provides a concrete starting point. The steps are an illustration and do not promise progress or justify continued investment regardless of results.</desc>
+<rect x="0" y="0" width="1600" height="900" rx="0" fill="#101b24" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="100" y="170" fill="#f5f1e9" font-family="Arial, Helvetica, sans-serif" font-size="94" font-weight="700" text-anchor="start">Pay the entry cost</text>
+<text x="105" y="276" fill="#8d9ba7" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="400" text-anchor="start">One small, checkable result.</text>
+<rect x="265" y="692" width="185" height="83" rx="0" fill="#e65745" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="450" y="609" width="185" height="166" rx="0" fill="#263945" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="450" y1="609" x2="635" y2="609" fill="none" stroke="#53646d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="635" y="526" width="185" height="249" rx="0" fill="#263945" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="635" y1="526" x2="820" y2="526" fill="none" stroke="#53646d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="820" y="443" width="185" height="332" rx="0" fill="#1c2c37" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="820" y1="443" x2="1005" y2="443" fill="none" stroke="#53646d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1005" y="360" width="185" height="415" rx="0" fill="#1c2c37" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="1005" y1="360" x2="1190" y2="360" fill="none" stroke="#53646d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1190" y="277" width="185" height="498" rx="0" fill="#1c2c37" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="1190" y1="277" x2="1375" y2="277" fill="none" stroke="#53646d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="100" y1="775" x2="1480" y2="775" fill="none" stroke="#31434e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="265" y1="692" x2="450" y2="692" fill="none" stroke="#efbd69" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="357.5" cy="646" r="14" fill="#efbd69" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="100" y="850" fill="#f5f1e9" font-family="Arial, Helvetica, sans-serif" font-size="37" font-weight="400" text-anchor="start">One checked table. One worked problem.</text>
+</svg>

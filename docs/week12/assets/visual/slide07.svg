@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="900" viewBox="0 0 1600 900" role="img"><title>Make feedback useful</title><desc>Three connected stages show an attempted solution, a precise question, and a revision. A schematic page, question mark, and checked page visualize the process. Office hours, tutors, peers, and mentors are possible sources of feedback.</desc>
+<rect x="0" y="0" width="1600" height="900" rx="0" fill="#101b24" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="100" y="155" fill="#f5f1e9" font-family="Arial, Helvetica, sans-serif" font-size="88" font-weight="700" text-anchor="start">Make feedback useful</text>
+<rect x="210" y="330" width="180" height="235" rx="8" fill="#f5f1e9" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="240.6" y1="407.55" x2="325.2" y2="407.55" fill="none" stroke="#81908e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="240.6" y1="442.8" x2="346.8" y2="442.8" fill="none" stroke="#81908e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="240.6" y1="478.05" x2="309.0" y2="478.05" fill="none" stroke="#81908e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="800" cy="450" r="116" fill="none" stroke="#62b5a6" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="800" y="490" fill="#62b5a6" font-family="Arial, Helvetica, sans-serif" font-size="122" font-weight="700" text-anchor="middle">?</text>
+<rect x="1210" y="330" width="180" height="235" rx="8" fill="#f5f1e9" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="1240.6" y1="407.55" x2="1325.2" y2="407.55" fill="none" stroke="#81908e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="1240.6" y1="442.8" x2="1346.8" y2="442.8" fill="none" stroke="#81908e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="1240.6" y1="478.05" x2="1309.0" y2="478.05" fill="none" stroke="#81908e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1240 510 L 1270 540 L 1355 435" fill="none" stroke="#e65745" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="440" y1="450" x2="635" y2="450" fill="none" stroke="#efbd69" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 618 437 L 635 450 L 618 463" fill="none" stroke="#efbd69" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="965" y1="450" x2="1160" y2="450" fill="none" stroke="#efbd69" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1143 437 L 1160 450 L 1143 463" fill="none" stroke="#efbd69" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="300" y="650" fill="#f5f1e9" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="700" text-anchor="middle">Attempted solution</text>
+<text x="800" y="650" fill="#f5f1e9" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="700" text-anchor="middle">Precise question</text>
+<text x="1300" y="650" fill="#f5f1e9" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="700" text-anchor="middle">Revision</text>
+<text x="800" y="810" fill="#8d9ba7" font-family="Arial, Helvetica, sans-serif" font-size="37" font-weight="400" text-anchor="middle">Office hours. Tutors. Peers. Mentors.</text>
+</svg>

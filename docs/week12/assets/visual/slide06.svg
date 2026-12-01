@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="900" viewBox="0 0 1600 900" role="img"><title>Work within your constraints</title><desc>An explicitly illustrative three-hour plan for the goal of one checked answer allocates 30 minutes to planning, 75 to work, 30 to rest or care, and 45 to checking. The timeline totals 180 minutes and asks students to adapt it to their own time, rest, and care constraints.</desc>
+<rect x="0" y="0" width="1600" height="900" rx="0" fill="#f5f1e9" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="100" y="150" fill="#1e333f" font-family="Arial, Helvetica, sans-serif" font-size="80" font-weight="700" text-anchor="start">Work within your constraints</text>
+<text x="100" y="265" fill="#1e333f" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="400" text-anchor="start">Goal: one checked answer</text>
+<text x="100" y="338" fill="#61716f" font-family="Arial, Helvetica, sans-serif" font-size="33" font-weight="400" text-anchor="start">An illustrative 3-hour plan</text>
+<rect x="100" y="410" width="233.33333333333334" height="145" rx="0" fill="#efbd69" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="216.66666666666669" y="494" fill="#1e333f" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" text-anchor="middle">Plan</text>
+<text x="216.66666666666669" y="621" fill="#1e333f" font-family="Arial, Helvetica, sans-serif" font-size="33" font-weight="400" text-anchor="middle">30 min</text>
+<rect x="333.33333333333337" y="410" width="583.3333333333334" height="145" rx="0" fill="#62b5a6" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="625.0" y="494" fill="#1e333f" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" text-anchor="middle">Work</text>
+<text x="625.0" y="621" fill="#1e333f" font-family="Arial, Helvetica, sans-serif" font-size="33" font-weight="400" text-anchor="middle">75 min</text>
+<rect x="916.6666666666667" y="410" width="233.33333333333334" height="145" rx="0" fill="#d0d8d2" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1033.3333333333335" y="494" fill="#1e333f" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" text-anchor="middle">Rest / care</text>
+<text x="1033.3333333333335" y="621" fill="#1e333f" font-family="Arial, Helvetica, sans-serif" font-size="33" font-weight="400" text-anchor="middle">30 min</text>
+<rect x="1150.0" y="410" width="350.0" height="145" rx="0" fill="#e65745" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1325.0" y="494" fill="#f5f1e9" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" text-anchor="middle">Check</text>
+<text x="1325.0" y="621" fill="#1e333f" font-family="Arial, Helvetica, sans-serif" font-size="33" font-weight="400" text-anchor="middle">45 min</text>
+<line x1="100.0" y1="388" x2="100.0" y2="402" fill="none" stroke="#1e333f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="100.0" y="373" fill="#61716f" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="middle">0h</text>
+<line x1="566.6666666666667" y1="388" x2="566.6666666666667" y2="402" fill="none" stroke="#1e333f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="566.6666666666667" y="373" fill="#61716f" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="middle">1h</text>
+<line x1="1033.3333333333335" y1="388" x2="1033.3333333333335" y2="402" fill="none" stroke="#1e333f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1033.3333333333335" y="373" fill="#61716f" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="middle">2h</text>
+<line x1="1500.0" y1="388" x2="1500.0" y2="402" fill="none" stroke="#1e333f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1500.0" y="373" fill="#61716f" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="middle">3h</text>
+<text x="100" y="770" fill="#1e333f" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="400" text-anchor="start">Adapt the plan to your time, rest, and care.</text>
+</svg>

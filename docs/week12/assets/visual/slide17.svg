@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="900" viewBox="0 0 1600 900" role="img"><title>Thank you</title><desc>A sunset over a dark horizon. The sole visible words are Thank you. No future milestones are invented.</desc>
+<rect x="0" y="0" width="1600" height="900" rx="0" fill="#101b24" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="800" cy="565" r="260" fill="#222b30" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="800" cy="565" r="225" fill="#343130" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="800" cy="565" r="188" fill="#5b4135" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="800" cy="565" r="158" fill="#b77845" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="800" cy="565" r="143" fill="#efbd69" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="0" y="590" width="1600" height="310" rx="0" fill="#0c1822" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="0" y1="590" x2="1600" y2="590" fill="none" stroke="#745238" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="677.5" y1="616" x2="922.5" y2="616" fill="none" stroke="#9d7447" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="702.5" y1="648" x2="897.5" y2="648" fill="none" stroke="#70583c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="722.5" y1="682" x2="877.5" y2="682" fill="none" stroke="#524737" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="745.0" y1="719" x2="855.0" y2="719" fill="none" stroke="#383a33" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="765.0" y1="756" x2="835.0" y2="756" fill="none" stroke="#2a3230" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="800" y="225" fill="#f5f1e9" font-family="Arial, Helvetica, sans-serif" font-size="105" font-weight="700" text-anchor="middle">Thank you.</text>
+</svg>

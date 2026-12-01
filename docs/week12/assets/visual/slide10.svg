@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="900" viewBox="0 0 1600 900" role="img"><title>Choose the next step from today</title><desc>A muted winding past path reaches the current choice and an open next step. The instruction is to compare future benefits and remaining costs. Before, Now, and Next distinguish past effort from the continuation decision.</desc>
+<rect x="0" y="0" width="1600" height="900" rx="0" fill="#101b24" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="100" y="150" fill="#f5f1e9" font-family="Arial, Helvetica, sans-serif" font-size="88" font-weight="700" text-anchor="start">Choose the next step</text>
+<path d="M 95 600 C 185 600 135 430 260 445 C 390 460 230 725 390 710 C 550 695 410 385 555 400 C 685 415 545 690 690 670 C 775 658 785 585 870 585" fill="none" stroke="#4b5b66" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="870" y1="585" x2="1450" y2="585" fill="none" stroke="#e65745" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="870" cy="585" r="52" fill="#101b24" stroke="#efbd69" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="870" cy="585" r="17" fill="#efbd69" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1190" cy="585" r="18" fill="#e65745" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1415" cy="585" r="18" fill="#101b24" stroke="#e65745" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="385" y="803" fill="#8d9ba7" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="400" text-anchor="middle">Before</text>
+<text x="870" y="803" fill="#efbd69" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="400" text-anchor="middle">Now</text>
+<text x="1330" y="803" fill="#f5f1e9" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="400" text-anchor="middle">Next</text>
+<text x="100" y="250" fill="#f5f1e9" font-family="Arial, Helvetica, sans-serif" font-size="88" font-weight="700" text-anchor="start">from today</text>
+<text x="100" y="337" fill="#efbd69" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="400" text-anchor="start">Compare future benefits and remaining costs.</text>
+</svg>
