@@ -1,0 +1,111 @@
+/* Presentation styles only. Student content is generated after permission. */
+.showcase-page { background: #faf9f6; }
+.showcase-page .site-header { padding-block: 1.4rem; }
+.showcase-hero { padding: clamp(3rem, 8vw, 6.5rem) 0 3rem; }
+.showcase-hero h1 { max-width: 12ch; margin: .5rem 0 1.5rem; color: var(--ink); font-size: clamp(3.4rem, 8vw, 6.6rem); line-height: .96; letter-spacing: -.055em; }
+.showcase-hero .lead { max-width: 43rem; font-size: clamp(1.15rem, 2vw, 1.45rem); line-height: 1.55; }
+.showcase-hero .site-kicker { color: var(--sfu-red); }
+.showcase-rule { height: .3rem; width: 5rem; margin: 2rem 0; background: var(--sfu-red); }
+.showcase-empty { margin: 1rem 0 3.5rem; padding: clamp(1.4rem, 4vw, 3rem); border: 1px solid var(--line); border-left: .4rem solid var(--sfu-red); background: white; border-radius: 0 1rem 1rem 0; }
+.showcase-empty h2 { color: var(--ink); font-size: clamp(1.7rem, 4vw, 2.3rem); letter-spacing: -.03em; margin: 0 0 1rem; }
+.showcase-empty p { max-width: 46rem; line-height: 1.65; }
+.showcase-method { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; padding-bottom: 4rem; }
+.showcase-method article { padding-top: 1rem; border-top: 2px solid var(--line); }
+.showcase-method span { color: var(--sfu-red); font-size: .8rem; font-weight: 850; letter-spacing: .1em; }
+.showcase-method h2 { font-size: 1.25rem; color: var(--ink); }
+.showcase-method p { font-size: .98rem; line-height: 1.6; }
+.showcase-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.3rem; margin-bottom: 4rem; }
+.showcase-card { padding: 1.65rem; display: grid; gap: .8rem; border: 1px solid var(--line); border-radius: 1rem; background: white; }
+.showcase-card h2 { margin: 0; color: var(--ink); line-height: 1.12; font-size: clamp(1.5rem, 3vw, 2.15rem); letter-spacing: -.03em; }
+.showcase-card p { line-height: 1.6; margin: .3rem 0; }
+.showcase-card .attribution { font-size: .87rem; color: var(--muted); }
+.showcase-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.25rem; margin-top: .5rem; }
+.showcase-button { padding: .7rem 1rem; background: var(--sfu-red); color: white; border-radius: .55rem; font-weight: 750; text-decoration: none; }
+.showcase-button:hover { background: var(--sfu-red-dark); }
+.showcase-rights { font-size: .9rem; }
+.private-banner { padding: .7rem 1rem; background: #fff0cb; color: #624400; font-size: .87rem; font-weight: 750; text-align: center; border-bottom: 1px solid #e2c980; }
+.showcase-deck { --accent: var(--sfu-red); }
+.showcase-deck .deck { background: #faf9f6; }
+.showcase-deck .slide { padding: clamp(1.5rem, 4vw, 3.5rem) clamp(1.25rem, 5vw, 5rem); overflow-y: auto; overflow-x: hidden; scroll-padding-bottom: 1.5rem; scrollbar-gutter: stable; overscroll-behavior: contain; }
+.showcase-deck .slide h1, .showcase-deck .slide h2 { max-width: 26ch; font-size: clamp(2rem, 4vw, 4.25rem); line-height: 1.05; margin: .5rem 0 1.3rem; letter-spacing: -.04em; color: var(--ink); }
+.showcase-deck .slide h1 { max-width: 24ch; }
+.showcase-deck .eyebrow { color: var(--accent); }
+.showcase-deck .slide p, .showcase-deck .slide li { font-size: clamp(1.05rem, 1.5vw, 1.4rem); line-height: 1.55; }
+.showcase-deck .slide-lead { max-width: 66ch; margin: 0 0 1.6rem; }
+.showcase-columns { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(16rem, .8fr); gap: clamp(1.5rem, 4vw, 4rem); align-items: start; }
+.showcase-columns.has-table { grid-template-columns: minmax(14rem, .8fr) minmax(0, 1.2fr); }
+.showcase-deck .slide ul { padding-left: 1.2em; }
+.showcase-deck .slide li + li { margin-top: .9rem; }
+.showcase-aside { padding: 1.5rem; border-radius: 1rem; background: white; border: 1px solid var(--line); }
+.showcase-aside h3 { color: var(--accent); font-size: 1rem; margin: 0 0 1rem; }
+.showcase-deck .showcase-aside p { font-size: 1rem; }
+.mechanism { list-style: none; padding: 0 !important; margin: 0 !important; display: grid; gap: .6rem; }
+.showcase-deck .mechanism li { margin: 0; padding: .85rem 1rem; background: #edf2f4; border-left: 3px solid var(--accent); border-radius: .3rem; font-size: 1rem; }
+.showcase-deck .slide .mechanism li + li { margin-top: 0; }
+.mechanism li + li::before { content: '↓'; display: block; color: var(--accent); font-weight: 800; margin-top: -.6rem; margin-bottom: .3rem; }
+.showcase-deck .slide .slide-source { margin: 1.8rem 0 0; padding-top: .85rem; border-top: 1px solid var(--line); font-size: .85rem; line-height: 1.5; color: var(--muted); }
+.showcase-deck .slide .slide-section-number { margin: 0 0 .4rem; color: var(--accent); font-weight: 800; font-size: .8rem; line-height: 1.25; letter-spacing: .12em; text-transform: uppercase; }
+.showcase-deck .private-banner { position: fixed; top: 62px; z-index: 22; width: 100%; }
+.showcase-deck.is-private .deck { top: 101px; }
+.showcase-deck .slide-count small { font-weight: 450; margin-left: .7rem; }
+.showcase-deck .deck-toolbar { gap: .5rem; }
+.showcase-deck .slide .project-copyright { color: var(--muted); font-size: .85rem; line-height: 1.4; margin: .7rem 0 0; }
+.evidence-bars { display: grid; gap: 1.1rem; }
+.evidence-bar-label { font-size: .9rem; display: block; margin-bottom: .35rem; line-height: 1.4; }
+.evidence-bar-track { background: #edf2f4; height: 2rem; border-radius: .2rem; overflow: hidden; }
+.evidence-bar-fill { background: var(--accent); height: 100%; min-width: 3px; }
+.evidence-value { font-size: 1.1rem; color: var(--ink); font-weight: 850; }
+.evidence-caption { font-size: .83rem !important; color: var(--muted); line-height: 1.45 !important; }
+.showcase-table { margin: 0; min-width: 0; }
+.showcase-table-scroll { overflow-x: auto; overscroll-behavior-x: contain; }
+.showcase-table-scroll:focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; }
+.showcase-table table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: clamp(.88rem, 1.15vw, 1.05rem); line-height: 1.35; }
+.showcase-table caption { margin-bottom: .85rem; text-align: left; color: var(--accent); font-weight: 800; font-size: 1rem; }
+.showcase-table th, .showcase-table td { padding: .65rem .6rem; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+.showcase-table thead th { background: #edf2f4; color: var(--ink); }
+.showcase-table tbody th { color: var(--ink); font-weight: 700; }
+.showcase-table tbody tr:last-child > * { border-bottom: 0; }
+.showcase-table .evidence-caption { display: block; margin: .85rem 0 0; }
+.showcase-deck .slide .formula-expression { margin: .3rem 0 1rem; color: var(--ink); font-size: clamp(1.05rem, 1.7vw, 1.6rem); font-weight: 750; line-height: 1.45; overflow-wrap: anywhere; white-space: pre-wrap; }
+/* A 720px-high desktop viewport leaves 565px below the private banner.
+   Tighten spacing before reducing body type, and retain slide scrolling. */
+@media screen and (min-width: 761px) and (max-height: 820px) {
+  .showcase-deck .slide { padding-block: 1.15rem 1.5rem; }
+  .showcase-deck .slide h1, .showcase-deck .slide h2 { max-width: 36ch; font-size: clamp(1.85rem, 3.1vw, 2.65rem); line-height: 1.06; margin: .15rem 0 .85rem; }
+  .showcase-deck .slide p, .showcase-deck .slide li { font-size: clamp(1rem, 1.4vw, 1.15rem); line-height: 1.45; }
+  .showcase-deck .slide-lead { margin-bottom: .85rem; }
+  .showcase-deck .slide li + li { margin-top: .55rem; }
+  .showcase-columns { gap: clamp(1.5rem, 3vw, 2.5rem); }
+  .showcase-aside { padding: 1rem; }
+  .showcase-aside h3 { margin-bottom: .65rem; }
+  .showcase-deck .slide .mechanism { gap: .65rem; }
+  .showcase-deck .slide .mechanism li { position: relative; margin: 0; padding: .55rem .75rem; font-size: .96rem; line-height: 1.35; }
+  .showcase-deck .slide .mechanism li + li::before { position: absolute; top: -.65rem; left: calc(50% - .3rem); margin: 0; font-size: .7rem; line-height: .65rem; }
+  .showcase-deck .slide .showcase-aside .evidence-caption { margin: .65rem 0 0; }
+  .showcase-deck .slide .slide-source { margin-top: .85rem; padding-top: .6rem; }
+  .evidence-bars { gap: .7rem; }
+  .evidence-bar-track { height: 1.5rem; }
+  .showcase-table th, .showcase-table td { padding: .45rem .5rem; }
+  .showcase-table caption { margin-bottom: .55rem; }
+}
+@media screen and (min-width: 761px) and (max-height: 620px) {
+  .showcase-deck .slide { padding-block: .85rem 1.25rem; }
+  .showcase-deck .slide h1, .showcase-deck .slide h2 { font-size: clamp(1.75rem, 2.7vw, 2.2rem); }
+}
+@media (max-width: 760px) {
+  .showcase-method, .showcase-grid, .showcase-columns, .showcase-columns.has-table { grid-template-columns: 1fr; }
+  .showcase-method { gap: .75rem; }
+  .showcase-page .site-header { align-items: flex-start; font-size: .85rem; }
+  .showcase-deck .deck-brand { font-size: .85rem; }
+  .showcase-deck .toolbar-link { font-size: .75rem; padding-inline: .45rem; }
+  .showcase-deck .icon-button { min-width: 2.1rem; }
+  .showcase-deck .slide-count small { display: none; }
+  .showcase-deck .private-banner { font-size: .75rem; min-height: 39px; display: grid; place-items: center; padding-block: .4rem; }
+}
+@media print {
+  .showcase-deck { height: auto; overflow: visible; }
+  .showcase-deck .deck { position: static; }
+  .showcase-deck .slide { position: relative; display: block !important; break-after: page; overflow: visible; min-height: 90vh; }
+  .showcase-deck .deck-toolbar, .showcase-deck .deck-controls, .showcase-deck .deck-progress, .showcase-deck .private-banner, .showcase-deck dialog { display: none; }
+  .showcase-deck .showcase-columns { grid-template-columns: 1.2fr 1fr; }
+}
