@@ -1,0 +1,28 @@
+{
+  "schema_version":"0.1",
+  "audit_level":"replication",
+  "design_family":"binary_absorbing",
+  "anticipation":2,
+  "cohorts":[
+    {"id":"NS","adoption":2018,"observed":[2010,2011,2012,2013,2014,2015,2018,2019]},
+    {"id":"NB","adoption":null,"observed":[2010,2011,2012,2013,2014,2015,2018,2019]},
+    {"id":"BC","adoption":null,"observed":[2010,2011,2012,2013,2014,2015,2018,2019]}
+  ],
+  "targets":[
+    {"cohort":"NS","baseline":2013,"period":2018},
+    {"cohort":"NS","baseline":2013,"period":2019},
+    {"cohort":"NS","baseline":2014,"period":2018},
+    {"cohort":"NS","baseline":2014,"period":2019},
+    {"cohort":"NS","baseline":2015,"period":2018},
+    {"cohort":"NS","baseline":2015,"period":2019}
+  ],
+  "provenance":[
+    {"status":"replicated","source":"quarters.csv, analysis.py, calculate()","description":"All four quarters in each retained year. Omit 2016 and 2017."},
+    {"status":"author_reported","source":"https://www.international.gc.ca/controls-controles/softwood-bois_oeuvre/other-autres/faq.aspx?lang=eng","description":"Atlantic Canada section. Eligibility applies to qualifying, certified lumber, from November 8, 2017."}
+  ],
+  "assumptions":[
+    "Exposure is eligibility for the Atlantic exclusion in the new regime in full calendar years. 2018 is the first full year. Null means ineligible for that exclusion, not duty-free.",
+    "The two-year buffer omits the petition and provisional phase. It does not establish when behaviour changed.",
+    "Unresolved: aggregate proxies for certified flows, old regime, parallel untreated log changes, spillovers and other shocks. No check of synthetic or model weights, placebo or effects."
+  ]
+}

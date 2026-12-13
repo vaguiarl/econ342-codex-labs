@@ -1,0 +1,2888 @@
+{
+  "data_file": "quarters.csv",
+  "data_sha256": "7b75483436708f1a98a6f9a05dbd8acaa0dfed2c5769893766a4223cd530cf2a",
+  "method": "SDID convex objectives, SLSQP, intercepts, standard noise-scaled penalties, no covariates, no sparsification",
+  "main": {
+    "estimate_log_points": 0.171061642872528,
+    "ratio_change_percent": 18.65638899739954,
+    "orientation": "NS minus weighted covered provinces; relative exemption eligibility",
+    "pre": [
+      "2010Q1",
+      "2010Q2",
+      "2010Q3",
+      "2010Q4",
+      "2011Q1",
+      "2011Q2",
+      "2011Q3",
+      "2011Q4",
+      "2012Q1",
+      "2012Q2",
+      "2012Q3",
+      "2012Q4",
+      "2013Q1",
+      "2013Q2",
+      "2013Q3",
+      "2013Q4",
+      "2014Q1",
+      "2014Q2",
+      "2014Q3",
+      "2014Q4",
+      "2015Q1",
+      "2015Q2",
+      "2015Q3",
+      "2015Q4"
+    ],
+    "post": [
+      "2018Q1",
+      "2018Q2",
+      "2018Q3",
+      "2018Q4",
+      "2019Q1",
+      "2019Q2",
+      "2019Q3",
+      "2019Q4"
+    ],
+    "unit_weights": {
+      "NB": 0.2854184623269101,
+      "QC": 0.17885040225423482,
+      "ON": 0.033799830870837905,
+      "MB": 0.0,
+      "SK": 0.0,
+      "AB": 0.23686245724973487,
+      "BC": 0.26506884729828234
+    },
+    "time_weights": {
+      "2010Q1": 5.852503994558681e-17,
+      "2010Q2": 0.0,
+      "2010Q3": 0.0,
+      "2010Q4": 0.3735192389964826,
+      "2011Q1": 4.737984821518935e-18,
+      "2011Q2": 0.0,
+      "2011Q3": 2.5574813587148274e-17,
+      "2011Q4": 3.307247065627989e-16,
+      "2012Q1": 2.492357609642211e-18,
+      "2012Q2": 7.094496135928978e-17,
+      "2012Q3": 0.0,
+      "2012Q4": 0.0,
+      "2013Q1": 1.4548067485923178e-17,
+      "2013Q2": 0.0,
+      "2013Q3": 0.0,
+      "2013Q4": 8.757432393720763e-17,
+      "2014Q1": 0.0,
+      "2014Q2": 4.168738900372135e-17,
+      "2014Q3": 4.337085739206075e-17,
+      "2014Q4": 4.0112500253676725e-17,
+      "2015Q1": 0.6264807610035171,
+      "2015Q2": 6.309825857363185e-17,
+      "2015Q3": 1.976390650654893e-16,
+      "2015Q4": 2.5440744553008765e-16
+    },
+    "noise_sd": 0.22119321027469013,
+    "zeta_unit": 0.372001155196896,
+    "zeta_time": 2.2119321027469012e-07,
+    "unit_fit": {
+      "intercept": -2.1910655400923513,
+      "objective": 0.06223525221645216,
+      "simplex_sum": 1.0,
+      "minimum_weight": 0.0,
+      "frank_wolfe_gap": 2.2296138546540334e-10,
+      "success": true,
+      "residual_rmse": 0.16997113629342858
+    },
+    "time_fit": {
+      "intercept": 0.2657788673414885,
+      "objective": 0.1225510503633552,
+      "simplex_sum": 1.0000000000000009,
+      "minimum_weight": 0.0,
+      "frank_wolfe_gap": 2.220446049250313e-16,
+      "success": true,
+      "residual_rmse": 0.35007292149397856
+    },
+    "weighted_regression_identity_error": 1.582067810090848e-15,
+    "pre_gap_linear_slope_per_quarter": -0.015776872847424732,
+    "series": [
+      {
+        "period": "2010Q1",
+        "post": false,
+        "ns_log": 11.551569088562433,
+        "weighted_donor_log": 13.58231877438177,
+        "centered_gap": 0.2689938590074674
+      },
+      {
+        "period": "2010Q2",
+        "post": false,
+        "ns_log": 12.007768037562883,
+        "weighted_donor_log": 13.746449065490264,
+        "centered_gap": 0.5610625168994257
+      },
+      {
+        "period": "2010Q3",
+        "post": false,
+        "ns_log": 11.613729616146838,
+        "weighted_donor_log": 13.666264046458876,
+        "centered_gap": 0.24720911451476502
+      },
+      {
+        "period": "2010Q4",
+        "post": false,
+        "ns_log": 11.740475294367254,
+        "weighted_donor_log": 13.695697897042244,
+        "centered_gap": 0.34452094215181495
+      },
+      {
+        "period": "2011Q1",
+        "post": false,
+        "ns_log": 11.582255612906417,
+        "weighted_donor_log": 13.622555273452821,
+        "centered_gap": 0.25944388428040055
+      },
+      {
+        "period": "2011Q2",
+        "post": false,
+        "ns_log": 11.698308995800003,
+        "weighted_donor_log": 13.673977787699837,
+        "centered_gap": 0.3240747529269732
+      },
+      {
+        "period": "2011Q3",
+        "post": false,
+        "ns_log": 11.544395061839623,
+        "weighted_donor_log": 13.70531574843725,
+        "centered_gap": 0.13882285822917728
+      },
+      {
+        "period": "2011Q4",
+        "post": false,
+        "ns_log": 11.481176766655649,
+        "weighted_donor_log": 13.712315703481657,
+        "centered_gap": 0.06860460800079649
+      },
+      {
+        "period": "2012Q1",
+        "post": false,
+        "ns_log": 11.299212307385105,
+        "weighted_donor_log": 13.635689317739415,
+        "centered_gap": -0.03673346552750667
+      },
+      {
+        "period": "2012Q2",
+        "post": false,
+        "ns_log": 11.392338501981111,
+        "weighted_donor_log": 13.723314110433439,
+        "centered_gap": -0.031232063625520556
+      },
+      {
+        "period": "2012Q3",
+        "post": false,
+        "ns_log": 11.41134667844111,
+        "weighted_donor_log": 13.78179612476016,
+        "centered_gap": -0.07070590149224687
+      },
+      {
+        "period": "2012Q4",
+        "post": false,
+        "ns_log": 11.401144381509479,
+        "weighted_donor_log": 13.731866925181151,
+        "centered_gap": -0.0309789988448661
+      },
+      {
+        "period": "2013Q1",
+        "post": false,
+        "ns_log": 11.661793645504963,
+        "weighted_donor_log": 13.769402604697621,
+        "centered_gap": 0.19213458563414454
+      },
+      {
+        "period": "2013Q2",
+        "post": false,
+        "ns_log": 11.71615198244408,
+        "weighted_donor_log": 13.91435451842215,
+        "centered_gap": 0.10154100884873385
+      },
+      {
+        "period": "2013Q3",
+        "post": false,
+        "ns_log": 11.814384695040138,
+        "weighted_donor_log": 13.875654075720085,
+        "centered_gap": 0.23847416414685574
+      },
+      {
+        "period": "2013Q4",
+        "post": false,
+        "ns_log": 11.655578875194164,
+        "weighted_donor_log": 13.87996196264589,
+        "centered_gap": 0.07536045737507946
+      },
+      {
+        "period": "2014Q1",
+        "post": false,
+        "ns_log": 11.472592933976488,
+        "weighted_donor_log": 13.853684966055587,
+        "centered_gap": -0.08134848725229604
+      },
+      {
+        "period": "2014Q2",
+        "post": false,
+        "ns_log": 11.652574357477231,
+        "weighted_donor_log": 14.012642816518571,
+        "centered_gap": -0.060324914214537007
+      },
+      {
+        "period": "2014Q3",
+        "post": false,
+        "ns_log": 11.789329175125323,
+        "weighted_donor_log": 13.967986272300639,
+        "centered_gap": 0.1210864476514888
+      },
+      {
+        "period": "2014Q4",
+        "post": false,
+        "ns_log": 11.77978729252863,
+        "weighted_donor_log": 13.97474548574564,
+        "centered_gap": 0.10478535160979474
+      },
+      {
+        "period": "2015Q1",
+        "post": false,
+        "ns_log": 11.423492977638675,
+        "weighted_donor_log": 13.92864618249201,
+        "centered_gap": -0.20540966002653116
+      },
+      {
+        "period": "2015Q2",
+        "post": false,
+        "ns_log": 11.814680546465711,
+        "weighted_donor_log": 14.037889521672465,
+        "centered_gap": 0.07653456962005079
+      },
+      {
+        "period": "2015Q3",
+        "post": false,
+        "ns_log": 11.81985854201412,
+        "weighted_donor_log": 14.042446049702995,
+        "centered_gap": 0.07715603713793184
+      },
+      {
+        "period": "2015Q4",
+        "post": false,
+        "ns_log": 11.723243114938564,
+        "weighted_donor_log": 14.097786213189945,
+        "centered_gap": -0.07479955342457467
+      },
+      {
+        "period": "2018Q1",
+        "post": true,
+        "ns_log": 11.90289107403144,
+        "weighted_donor_log": 13.975648065922137,
+        "centered_gap": 0.22698655293610726
+      },
+      {
+        "period": "2018Q2",
+        "post": true,
+        "ns_log": 11.995265190727032,
+        "weighted_donor_log": 14.17951913069758,
+        "centered_gap": 0.11548960485625726
+      },
+      {
+        "period": "2018Q3",
+        "post": true,
+        "ns_log": 12.00580908939778,
+        "weighted_donor_log": 14.133930092273104,
+        "centered_gap": 0.17162254195148163
+      },
+      {
+        "period": "2018Q4",
+        "post": true,
+        "ns_log": 11.766962849305783,
+        "weighted_donor_log": 14.010782115829224,
+        "centered_gap": 0.055924278303363106
+      },
+      {
+        "period": "2019Q1",
+        "post": true,
+        "ns_log": 11.863603463120795,
+        "weighted_donor_log": 13.968795098444808,
+        "centered_gap": 0.19455190950279144
+      },
+      {
+        "period": "2019Q2",
+        "post": true,
+        "ns_log": 11.96322371219131,
+        "weighted_donor_log": 14.185435304248966,
+        "centered_gap": 0.07753195276914893
+      },
+      {
+        "period": "2019Q3",
+        "post": true,
+        "ns_log": 12.072055420622544,
+        "weighted_donor_log": 14.081474938180037,
+        "centered_gap": 0.2903240272693117
+      },
+      {
+        "period": "2019Q4",
+        "post": true,
+        "ns_log": 11.967790075373161,
+        "weighted_donor_log": 14.031471344808203,
+        "centered_gap": 0.23606227539176095
+      }
+    ]
+  },
+  "pre_only_placebo": {
+    "estimate_log_points": -0.11386226108228659,
+    "ratio_change_percent": -10.761913700807545,
+    "orientation": "NS minus weighted covered provinces; relative exemption eligibility",
+    "pre": [
+      "2010Q1",
+      "2010Q2",
+      "2010Q3",
+      "2010Q4",
+      "2011Q1",
+      "2011Q2",
+      "2011Q3",
+      "2011Q4",
+      "2012Q1",
+      "2012Q2",
+      "2012Q3",
+      "2012Q4",
+      "2013Q1",
+      "2013Q2",
+      "2013Q3",
+      "2013Q4"
+    ],
+    "post": [
+      "2014Q1",
+      "2014Q2",
+      "2014Q3",
+      "2014Q4",
+      "2015Q1",
+      "2015Q2",
+      "2015Q3",
+      "2015Q4"
+    ],
+    "unit_weights": {
+      "NB": 0.22384568040989422,
+      "QC": 0.22375218320131918,
+      "ON": 0.03438294218469221,
+      "MB": 0.0,
+      "SK": 8.3868666667214e-18,
+      "AB": 0.2747623504551916,
+      "BC": 0.24325684374890266
+    },
+    "time_weights": {
+      "2010Q1": 0.0,
+      "2010Q2": 7.752722961011041e-18,
+      "2010Q3": 0.0,
+      "2010Q4": 3.553669364045405e-17,
+      "2011Q1": 0.0,
+      "2011Q2": 1.5739749740817626e-17,
+      "2011Q3": 2.158503718843926e-17,
+      "2011Q4": 8.110401576686709e-19,
+      "2012Q1": 1.4280235820211068e-16,
+      "2012Q2": 0.0,
+      "2012Q3": 0.0,
+      "2012Q4": 0.49813470263024795,
+      "2013Q1": 0.0,
+      "2013Q2": 0.11593657733373873,
+      "2013Q3": 0.3859287200360131,
+      "2013Q4": 1.1349563866849824e-16
+    },
+    "noise_sd": 0.22614338674047277,
+    "zeta_unit": 0.3803263264867959,
+    "zeta_time": 2.2614338674047275e-07,
+    "unit_fit": {
+      "intercept": -2.127745251052726,
+      "objective": 0.06134360082357062,
+      "simplex_sum": 0.9999999999999999,
+      "minimum_weight": 0.0,
+      "frank_wolfe_gap": 4.146012075323391e-09,
+      "success": true,
+      "residual_rmse": 0.1649345688635317
+    },
+    "time_fit": {
+      "intercept": 0.24340245065147137,
+      "objective": 0.014962994307511378,
+      "simplex_sum": 1.0,
+      "minimum_weight": 0.0,
+      "frank_wolfe_gap": 1.8074430840897548e-13,
+      "success": true,
+      "residual_rmse": 0.12232331873968431
+    },
+    "weighted_regression_identity_error": 4.524158825347513e-15,
+    "pre_gap_linear_slope_per_quarter": -0.022122151357394357,
+    "series": [
+      {
+        "period": "2010Q1",
+        "post": false,
+        "ns_log": 11.551569088562433,
+        "weighted_donor_log": 13.572678222485106,
+        "centered_gap": 0.18831992960725064
+      },
+      {
+        "period": "2010Q2",
+        "post": false,
+        "ns_log": 12.007768037562883,
+        "weighted_donor_log": 13.74421936477669,
+        "centered_gap": 0.4729777363161167
+      },
+      {
+        "period": "2010Q3",
+        "post": false,
+        "ns_log": 11.613729616146838,
+        "weighted_donor_log": 13.65466900442107,
+        "centered_gap": 0.16848967525569147
+      },
+      {
+        "period": "2010Q4",
+        "post": false,
+        "ns_log": 11.740475294367254,
+        "weighted_donor_log": 13.692672981808679,
+        "centered_gap": 0.2572313760884972
+      },
+      {
+        "period": "2011Q1",
+        "post": false,
+        "ns_log": 11.582255612906417,
+        "weighted_donor_log": 13.61997915064202,
+        "centered_gap": 0.17170552579431853
+      },
+      {
+        "period": "2011Q2",
+        "post": false,
+        "ns_log": 11.698308995800003,
+        "weighted_donor_log": 13.660439322909053,
+        "centered_gap": 0.2472987364208743
+      },
+      {
+        "period": "2011Q3",
+        "post": false,
+        "ns_log": 11.544395061839623,
+        "weighted_donor_log": 13.69708296391373,
+        "centered_gap": 0.056741161455815536
+      },
+      {
+        "period": "2011Q4",
+        "post": false,
+        "ns_log": 11.481176766655649,
+        "weighted_donor_log": 13.701728068587851,
+        "centered_gap": -0.011122238402282214
+      },
+      {
+        "period": "2012Q1",
+        "post": false,
+        "ns_log": 11.299212307385105,
+        "weighted_donor_log": 13.624846814440861,
+        "centered_gap": -0.11620544352583284
+      },
+      {
+        "period": "2012Q2",
+        "post": false,
+        "ns_log": 11.392338501981111,
+        "weighted_donor_log": 13.706350527786533,
+        "centered_gap": -0.1045829622754999
+      },
+      {
+        "period": "2012Q3",
+        "post": false,
+        "ns_log": 11.41134667844111,
+        "weighted_donor_log": 13.774417340608533,
+        "centered_gap": -0.1536415986375017
+      },
+      {
+        "period": "2012Q4",
+        "post": false,
+        "ns_log": 11.401144381509479,
+        "weighted_donor_log": 13.72514725525849,
+        "centered_gap": -0.11457381021908919
+      },
+      {
+        "period": "2013Q1",
+        "post": false,
+        "ns_log": 11.661793645504963,
+        "weighted_donor_log": 13.7635420303325,
+        "centered_gap": 0.10768067870238252
+      },
+      {
+        "period": "2013Q2",
+        "post": false,
+        "ns_log": 11.71615198244408,
+        "weighted_donor_log": 13.917914211306314,
+        "centered_gap": 0.007666834667685585
+      },
+      {
+        "period": "2013Q3",
+        "post": false,
+        "ns_log": 11.814384695040138,
+        "weighted_donor_log": 13.878231630587715,
+        "centered_gap": 0.14558212798234482
+      },
+      {
+        "period": "2013Q4",
+        "post": false,
+        "ns_log": 11.655578875194164,
+        "weighted_donor_log": 13.881634668319688,
+        "centered_gap": -0.016626729595601297
+      },
+      {
+        "period": "2014Q1",
+        "post": true,
+        "ns_log": 11.472592933976488,
+        "weighted_donor_log": 13.869565289927316,
+        "centered_gap": -0.18754329242090595
+      },
+      {
+        "period": "2014Q2",
+        "post": true,
+        "ns_log": 11.652574357477231,
+        "weighted_donor_log": 14.024533354113695,
+        "centered_gap": -0.1625299331065415
+      },
+      {
+        "period": "2014Q3",
+        "post": true,
+        "ns_log": 11.789329175125323,
+        "weighted_donor_log": 13.987898363114304,
+        "centered_gap": 0.010859875540938368
+      },
+      {
+        "period": "2014Q4",
+        "post": true,
+        "ns_log": 11.77978729252863,
+        "weighted_donor_log": 13.9935374986399,
+        "centered_gap": -0.004321142581349413
+      },
+      {
+        "period": "2015Q1",
+        "post": true,
+        "ns_log": 11.423492977638675,
+        "weighted_donor_log": 13.957810718075299,
+        "centered_gap": -0.32488867690670364
+      },
+      {
+        "period": "2015Q2",
+        "post": true,
+        "ns_log": 11.814680546465711,
+        "weighted_donor_log": 14.048669473027076,
+        "centered_gap": -0.02455986303144453
+      },
+      {
+        "period": "2015Q3",
+        "post": true,
+        "ns_log": 11.81985854201412,
+        "weighted_donor_log": 14.059832353495562,
+        "centered_gap": -0.03054474795151929
+      },
+      {
+        "period": "2015Q4",
+        "post": true,
+        "ns_log": 11.723243114938564,
+        "weighted_donor_log": 14.120042486669252,
+        "centered_gap": -0.18737030820076672
+      }
+    ]
+  },
+  "leave_one_donor_out": {
+    "NB": {
+      "estimate_log_points": 0.14401110523495664,
+      "ratio_change_percent": 15.489693385550051,
+      "orientation": "NS minus weighted covered provinces; relative exemption eligibility",
+      "pre": [
+        "2010Q1",
+        "2010Q2",
+        "2010Q3",
+        "2010Q4",
+        "2011Q1",
+        "2011Q2",
+        "2011Q3",
+        "2011Q4",
+        "2012Q1",
+        "2012Q2",
+        "2012Q3",
+        "2012Q4",
+        "2013Q1",
+        "2013Q2",
+        "2013Q3",
+        "2013Q4",
+        "2014Q1",
+        "2014Q2",
+        "2014Q3",
+        "2014Q4",
+        "2015Q1",
+        "2015Q2",
+        "2015Q3",
+        "2015Q4"
+      ],
+      "post": [
+        "2018Q1",
+        "2018Q2",
+        "2018Q3",
+        "2018Q4",
+        "2019Q1",
+        "2019Q2",
+        "2019Q3",
+        "2019Q4"
+      ],
+      "unit_weights": {
+        "QC": 0.24386915062400394,
+        "ON": 0.09900781911934141,
+        "MB": 4.848703507377663e-19,
+        "SK": 1.0414076466561409e-17,
+        "AB": 0.30734982623873813,
+        "BC": 0.3497732040179166
+      },
+      "time_weights": {
+        "2010Q1": 1.6498345473022277e-16,
+        "2010Q2": 1.875726853724247e-16,
+        "2010Q3": 0.0,
+        "2010Q4": 0.3865443552868792,
+        "2011Q1": 0.0,
+        "2011Q2": 0.0,
+        "2011Q3": 1.5382873672413697e-17,
+        "2011Q4": 0.0,
+        "2012Q1": 9.639102476034879e-19,
+        "2012Q2": 0.0,
+        "2012Q3": 0.0,
+        "2012Q4": 0.0,
+        "2013Q1": 2.0673834588177468e-17,
+        "2013Q2": 9.54518380707289e-17,
+        "2013Q3": 2.6084203854922557e-17,
+        "2013Q4": 0.0,
+        "2014Q1": 1.6883311521576754e-16,
+        "2014Q2": 4.136634506340128e-17,
+        "2014Q3": 0.0,
+        "2014Q4": 4.023904729423131e-17,
+        "2015Q1": 0.6134556447131214,
+        "2015Q2": 0.0,
+        "2015Q3": 9.131469968384182e-17,
+        "2015Q4": 8.434114225768209e-17
+      },
+      "noise_sd": 0.23453156457903773,
+      "zeta_unit": 0.39443350383671577,
+      "zeta_time": 2.345315645790377e-07,
+      "unit_fit": {
+        "intercept": -2.3973378127322356,
+        "objective": 0.08330128163176989,
+        "simplex_sum": 1.0000000000000002,
+        "minimum_weight": 4.848703507377663e-19,
+        "frank_wolfe_gap": 1.310902164597394e-09,
+        "success": true,
+        "residual_rmse": 0.19696091005412583
+      },
+      "time_fit": {
+        "intercept": 0.2805662839576968,
+        "objective": 0.14281035827809113,
+        "simplex_sum": 1.0000000000000016,
+        "minimum_weight": 0.0,
+        "frank_wolfe_gap": 4.440892098500626e-16,
+        "success": true,
+        "residual_rmse": 0.3779025777605418
+      },
+      "weighted_regression_identity_error": 1.5543122344752192e-15,
+      "pre_gap_linear_slope_per_quarter": -0.021355640339059723,
+      "series": [
+        {
+          "period": "2010Q1",
+          "post": false,
+          "ns_log": 11.551569088562433,
+          "weighted_donor_log": 13.74717433332631,
+          "centered_gap": 0.33800432186475415
+        },
+        {
+          "period": "2010Q2",
+          "post": false,
+          "ns_log": 12.007768037562883,
+          "weighted_donor_log": 13.952252672908163,
+          "centered_gap": 0.58912493128335
+        },
+        {
+          "period": "2010Q3",
+          "post": false,
+          "ns_log": 11.613729616146838,
+          "weighted_donor_log": 13.807442024840272,
+          "centered_gap": 0.33989715793519704
+        },
+        {
+          "period": "2010Q4",
+          "post": false,
+          "ns_log": 11.740475294367254,
+          "weighted_donor_log": 13.84117520359749,
+          "centered_gap": 0.4329096573983948
+        },
+        {
+          "period": "2011Q1",
+          "post": false,
+          "ns_log": 11.582255612906417,
+          "weighted_donor_log": 13.802026429365537,
+          "centered_gap": 0.3138387501695119
+        },
+        {
+          "period": "2011Q2",
+          "post": false,
+          "ns_log": 11.698308995800003,
+          "weighted_donor_log": 13.804552273541898,
+          "centered_gap": 0.4273662888867369
+        },
+        {
+          "period": "2011Q3",
+          "post": false,
+          "ns_log": 11.544395061839623,
+          "weighted_donor_log": 13.879010277746062,
+          "centered_gap": 0.19899435072219251
+        },
+        {
+          "period": "2011Q4",
+          "post": false,
+          "ns_log": 11.481176766655649,
+          "weighted_donor_log": 13.885630313012422,
+          "centered_gap": 0.1291560202718598
+        },
+        {
+          "period": "2012Q1",
+          "post": false,
+          "ns_log": 11.299212307385105,
+          "weighted_donor_log": 13.813121525552347,
+          "centered_gap": 0.019700348461388906
+        },
+        {
+          "period": "2012Q2",
+          "post": false,
+          "ns_log": 11.392338501981111,
+          "weighted_donor_log": 13.880727445630896,
+          "centered_gap": 0.045220622978848546
+        },
+        {
+          "period": "2012Q3",
+          "post": false,
+          "ns_log": 11.41134667844111,
+          "weighted_donor_log": 13.992768459785042,
+          "centered_gap": -0.04781221471530106
+        },
+        {
+          "period": "2012Q4",
+          "post": false,
+          "ns_log": 11.401144381509479,
+          "weighted_donor_log": 13.922725445769567,
+          "centered_gap": 0.012028502368543137
+        },
+        {
+          "period": "2013Q1",
+          "post": false,
+          "ns_log": 11.661793645504963,
+          "weighted_donor_log": 13.963481781223162,
+          "centered_gap": 0.23192143091043338
+        },
+        {
+          "period": "2013Q2",
+          "post": false,
+          "ns_log": 11.71615198244408,
+          "weighted_donor_log": 14.134976259884318,
+          "centered_gap": 0.1147852891883927
+        },
+        {
+          "period": "2013Q3",
+          "post": false,
+          "ns_log": 11.814384695040138,
+          "weighted_donor_log": 14.0834374902991,
+          "centered_gap": 0.2645567713696666
+        },
+        {
+          "period": "2013Q4",
+          "post": false,
+          "ns_log": 11.655578875194164,
+          "weighted_donor_log": 14.085611912601212,
+          "centered_gap": 0.10357652922158156
+        },
+        {
+          "period": "2014Q1",
+          "post": false,
+          "ns_log": 11.472592933976488,
+          "weighted_donor_log": 14.087198166000665,
+          "centered_gap": -0.08099566539554726
+        },
+        {
+          "period": "2014Q2",
+          "post": false,
+          "ns_log": 11.652574357477231,
+          "weighted_donor_log": 14.254802536539408,
+          "centered_gap": -0.06861861243354372
+        },
+        {
+          "period": "2014Q3",
+          "post": false,
+          "ns_log": 11.789329175125323,
+          "weighted_donor_log": 14.233491246310182,
+          "centered_gap": 0.08944749544377206
+        },
+        {
+          "period": "2014Q4",
+          "post": false,
+          "ns_log": 11.77978729252863,
+          "weighted_donor_log": 14.236057654303092,
+          "centered_gap": 0.07733920485416856
+        },
+        {
+          "period": "2015Q1",
+          "post": false,
+          "ns_log": 11.423492977638675,
+          "weighted_donor_log": 14.229883120758338,
+          "centered_gap": -0.27278057649103093
+        },
+        {
+          "period": "2015Q2",
+          "post": false,
+          "ns_log": 11.814680546465711,
+          "weighted_donor_log": 14.263288946332251,
+          "centered_gap": 0.08500116676209135
+        },
+        {
+          "period": "2015Q3",
+          "post": false,
+          "ns_log": 11.81985854201412,
+          "weighted_donor_log": 14.308851300921926,
+          "centered_gap": 0.04461680772082577
+        },
+        {
+          "period": "2015Q4",
+          "post": false,
+          "ns_log": 11.723243114938564,
+          "weighted_donor_log": 14.373609166830054,
+          "centered_gap": -0.11675648526285887
+        },
+        {
+          "period": "2018Q1",
+          "post": true,
+          "ns_log": 11.90289107403144,
+          "weighted_donor_log": 14.219075541068678,
+          "centered_gap": 0.21742509959139422
+        },
+        {
+          "period": "2018Q2",
+          "post": true,
+          "ns_log": 11.995265190727032,
+          "weighted_donor_log": 14.46396019964887,
+          "centered_gap": 0.06491455770679355
+        },
+        {
+          "period": "2018Q3",
+          "post": true,
+          "ns_log": 12.00580908939778,
+          "weighted_donor_log": 14.410072351245852,
+          "centered_gap": 0.1293463047805572
+        },
+        {
+          "period": "2018Q4",
+          "post": true,
+          "ns_log": 11.766962849305783,
+          "weighted_donor_log": 14.277171861066178,
+          "centered_gap": 0.02340055486823811
+        },
+        {
+          "period": "2019Q1",
+          "post": true,
+          "ns_log": 11.863603463120795,
+          "weighted_donor_log": 14.226860574312532,
+          "centered_gap": 0.17035245543689204
+        },
+        {
+          "period": "2019Q2",
+          "post": true,
+          "ns_log": 11.96322371219131,
+          "weighted_donor_log": 14.45123424683472,
+          "centered_gap": 0.04559903198522175
+        },
+        {
+          "period": "2019Q3",
+          "post": true,
+          "ns_log": 12.072055420622544,
+          "weighted_donor_log": 14.32866579549045,
+          "centered_gap": 0.2769991917607255
+        },
+        {
+          "period": "2019Q4",
+          "post": true,
+          "ns_log": 11.967790075373161,
+          "weighted_donor_log": 14.277347996251962,
+          "centered_gap": 0.22405164574983072
+        }
+      ]
+    },
+    "QC": {
+      "estimate_log_points": 0.16020570745439766,
+      "ratio_change_percent": 17.375229575637547,
+      "orientation": "NS minus weighted covered provinces; relative exemption eligibility",
+      "pre": [
+        "2010Q1",
+        "2010Q2",
+        "2010Q3",
+        "2010Q4",
+        "2011Q1",
+        "2011Q2",
+        "2011Q3",
+        "2011Q4",
+        "2012Q1",
+        "2012Q2",
+        "2012Q3",
+        "2012Q4",
+        "2013Q1",
+        "2013Q2",
+        "2013Q3",
+        "2013Q4",
+        "2014Q1",
+        "2014Q2",
+        "2014Q3",
+        "2014Q4",
+        "2015Q1",
+        "2015Q2",
+        "2015Q3",
+        "2015Q4"
+      ],
+      "post": [
+        "2018Q1",
+        "2018Q2",
+        "2018Q3",
+        "2018Q4",
+        "2019Q1",
+        "2019Q2",
+        "2019Q3",
+        "2019Q4"
+      ],
+      "unit_weights": {
+        "NB": 0.3156929164320334,
+        "ON": 0.1028404506391911,
+        "MB": 3.5636391069435775e-18,
+        "SK": 0.0,
+        "AB": 0.28110934867563403,
+        "BC": 0.3003572842531416
+      },
+      "time_weights": {
+        "2010Q1": 7.650419446933764e-17,
+        "2010Q2": 1.114101007697883e-16,
+        "2010Q3": 0.0,
+        "2010Q4": 0.37033142083252574,
+        "2011Q1": 2.4961348541238255e-16,
+        "2011Q2": 1.1989502010752043e-16,
+        "2011Q3": 0.0,
+        "2011Q4": 3.043526771922724e-16,
+        "2012Q1": 0.0,
+        "2012Q2": 2.2508284797624937e-18,
+        "2012Q3": 0.0,
+        "2012Q4": 0.0,
+        "2013Q1": 0.0,
+        "2013Q2": 1.388194136661397e-16,
+        "2013Q3": 0.0,
+        "2013Q4": 4.886743398716346e-17,
+        "2014Q1": 0.0,
+        "2014Q2": 0.0,
+        "2014Q3": 1.3886204767181642e-16,
+        "2014Q4": 0.0,
+        "2015Q1": 0.6296685791674735,
+        "2015Q2": 5.631720909012513e-17,
+        "2015Q3": 0.0,
+        "2015Q4": 2.361302493312497e-16
+      },
+      "noise_sd": 0.23723879417226024,
+      "zeta_unit": 0.3989865031571349,
+      "zeta_time": 2.3723879417226024e-07,
+      "unit_fit": {
+        "intercept": -2.1193043376159224,
+        "objective": 0.07397491936947141,
+        "simplex_sum": 1.0000000000000002,
+        "minimum_weight": 0.0,
+        "frank_wolfe_gap": 2.3394064463388986e-12,
+        "success": true,
+        "residual_rmse": 0.17171257279110216
+      },
+      "time_fit": {
+        "intercept": 0.2582935826120387,
+        "objective": 0.14278480018078446,
+        "simplex_sum": 1.0000000000000007,
+        "minimum_weight": 0.0,
+        "frank_wolfe_gap": 4.440892098500626e-16,
+        "success": true,
+        "residual_rmse": 0.3778687605250723
+      },
+      "weighted_regression_identity_error": 1.942890293094024e-16,
+      "pre_gap_linear_slope_per_quarter": -0.014921004181786523,
+      "series": [
+        {
+          "period": "2010Q1",
+          "post": false,
+          "ns_log": 11.551569088562433,
+          "weighted_donor_log": 13.494304667496955,
+          "centered_gap": 0.2762240826180027
+        },
+        {
+          "period": "2010Q2",
+          "post": false,
+          "ns_log": 12.007768037562883,
+          "weighted_donor_log": 13.682551473738263,
+          "centered_gap": 0.5441762253771469
+        },
+        {
+          "period": "2010Q3",
+          "post": false,
+          "ns_log": 11.613729616146838,
+          "weighted_donor_log": 13.602249724911067,
+          "centered_gap": 0.23043955278829786
+        },
+        {
+          "period": "2010Q4",
+          "post": false,
+          "ns_log": 11.740475294367254,
+          "weighted_donor_log": 13.62125701522478,
+          "centered_gap": 0.3381779406950032
+        },
+        {
+          "period": "2011Q1",
+          "post": false,
+          "ns_log": 11.582255612906417,
+          "weighted_donor_log": 13.539436627671638,
+          "centered_gap": 0.26177864678730645
+        },
+        {
+          "period": "2011Q2",
+          "post": false,
+          "ns_log": 11.698308995800003,
+          "weighted_donor_log": 13.597953894000838,
+          "centered_gap": 0.31931476335169373
+        },
+        {
+          "period": "2011Q3",
+          "post": false,
+          "ns_log": 11.544395061839623,
+          "weighted_donor_log": 13.64848232668546,
+          "centered_gap": 0.11487239670668936
+        },
+        {
+          "period": "2011Q4",
+          "post": false,
+          "ns_log": 11.481176766655649,
+          "weighted_donor_log": 13.65880428794723,
+          "centered_gap": 0.041332140260947
+        },
+        {
+          "period": "2012Q1",
+          "post": false,
+          "ns_log": 11.299212307385105,
+          "weighted_donor_log": 13.58466209119614,
+          "centered_gap": -0.06649012225850681
+        },
+        {
+          "period": "2012Q2",
+          "post": false,
+          "ns_log": 11.392338501981111,
+          "weighted_donor_log": 13.679218382247749,
+          "centered_gap": -0.06792021871411036
+        },
+        {
+          "period": "2012Q3",
+          "post": false,
+          "ns_log": 11.41134667844111,
+          "weighted_donor_log": 13.751654120102305,
+          "centered_gap": -0.12134778010867064
+        },
+        {
+          "period": "2012Q4",
+          "post": false,
+          "ns_log": 11.401144381509479,
+          "weighted_donor_log": 13.669797328318424,
+          "centered_gap": -0.049693285256418473
+        },
+        {
+          "period": "2013Q1",
+          "post": false,
+          "ns_log": 11.661793645504963,
+          "weighted_donor_log": 13.700177233941533,
+          "centered_gap": 0.1805760731159567
+        },
+        {
+          "period": "2013Q2",
+          "post": false,
+          "ns_log": 11.71615198244408,
+          "weighted_donor_log": 13.846064899728578,
+          "centered_gap": 0.08904674426802872
+        },
+        {
+          "period": "2013Q3",
+          "post": false,
+          "ns_log": 11.814384695040138,
+          "weighted_donor_log": 13.800067522196859,
+          "centered_gap": 0.23327683439580804
+        },
+        {
+          "period": "2013Q4",
+          "post": false,
+          "ns_log": 11.655578875194164,
+          "weighted_donor_log": 13.806156845709442,
+          "centered_gap": 0.06838169103725145
+        },
+        {
+          "period": "2014Q1",
+          "post": false,
+          "ns_log": 11.472592933976488,
+          "weighted_donor_log": 13.759956638055229,
+          "centered_gap": -0.06840404252621424
+        },
+        {
+          "period": "2014Q2",
+          "post": false,
+          "ns_log": 11.652574357477231,
+          "weighted_donor_log": 13.919812459025,
+          "centered_gap": -0.04827843999523962
+        },
+        {
+          "period": "2014Q3",
+          "post": false,
+          "ns_log": 11.789329175125323,
+          "weighted_donor_log": 13.870666818062091,
+          "centered_gap": 0.13762201861575862
+        },
+        {
+          "period": "2014Q4",
+          "post": false,
+          "ns_log": 11.77978729252863,
+          "weighted_donor_log": 13.883904031716575,
+          "centered_gap": 0.11484292236458282
+        },
+        {
+          "period": "2015Q1",
+          "post": false,
+          "ns_log": 11.423492977638675,
+          "weighted_donor_log": 13.841347615715808,
+          "centered_gap": -0.19889497652460575
+        },
+        {
+          "period": "2015Q2",
+          "post": false,
+          "ns_log": 11.814680546465711,
+          "weighted_donor_log": 13.957665995899802,
+          "centered_gap": 0.07597421211843569
+        },
+        {
+          "period": "2015Q3",
+          "post": false,
+          "ns_log": 11.81985854201412,
+          "weighted_donor_log": 13.973739450449873,
+          "centered_gap": 0.06507875311677447
+        },
+        {
+          "period": "2015Q4",
+          "post": false,
+          "ns_log": 11.723243114938564,
+          "weighted_donor_log": 14.020561134246535,
+          "centered_gap": -0.07835835775544409
+        },
+        {
+          "period": "2018Q1",
+          "post": true,
+          "ns_log": 11.90289107403144,
+          "weighted_donor_log": 13.901564184194605,
+          "centered_gap": 0.22028655138936282
+        },
+        {
+          "period": "2018Q2",
+          "post": true,
+          "ns_log": 11.995265190727032,
+          "weighted_donor_log": 14.113003004116687,
+          "centered_gap": 0.10122184816287261
+        },
+        {
+          "period": "2018Q3",
+          "post": true,
+          "ns_log": 12.00580908939778,
+          "weighted_donor_log": 14.083295499425347,
+          "centered_gap": 0.14147325152496082
+        },
+        {
+          "period": "2018Q4",
+          "post": true,
+          "ns_log": 11.766962849305783,
+          "weighted_donor_log": 13.943915482681046,
+          "centered_gap": 0.04200702817726354
+        },
+        {
+          "period": "2019Q1",
+          "post": true,
+          "ns_log": 11.863603463120795,
+          "weighted_donor_log": 13.880340549735681,
+          "centered_gap": 0.2022225749376383
+        },
+        {
+          "period": "2019Q2",
+          "post": true,
+          "ns_log": 11.96322371219131,
+          "weighted_donor_log": 14.115176820458245,
+          "centered_gap": 0.06700655328559302
+        },
+        {
+          "period": "2019Q3",
+          "post": true,
+          "ns_log": 12.072055420622544,
+          "weighted_donor_log": 14.010297143957033,
+          "centered_gap": 0.28071793821803626
+        },
+        {
+          "period": "2019Q4",
+          "post": true,
+          "ns_log": 11.967790075373161,
+          "weighted_donor_log": 13.960039822986232,
+          "centered_gap": 0.22670991393945394
+        }
+      ]
+    },
+    "ON": {
+      "estimate_log_points": 0.0987121382080316,
+      "ratio_change_percent": 10.374852679495193,
+      "orientation": "NS minus weighted covered provinces; relative exemption eligibility",
+      "pre": [
+        "2010Q1",
+        "2010Q2",
+        "2010Q3",
+        "2010Q4",
+        "2011Q1",
+        "2011Q2",
+        "2011Q3",
+        "2011Q4",
+        "2012Q1",
+        "2012Q2",
+        "2012Q3",
+        "2012Q4",
+        "2013Q1",
+        "2013Q2",
+        "2013Q3",
+        "2013Q4",
+        "2014Q1",
+        "2014Q2",
+        "2014Q3",
+        "2014Q4",
+        "2015Q1",
+        "2015Q2",
+        "2015Q3",
+        "2015Q4"
+      ],
+      "post": [
+        "2018Q1",
+        "2018Q2",
+        "2018Q3",
+        "2018Q4",
+        "2019Q1",
+        "2019Q2",
+        "2019Q3",
+        "2019Q4"
+      ],
+      "unit_weights": {
+        "NB": 0.2885249065996413,
+        "QC": 0.19703151390041831,
+        "MB": 3.309302634799228e-18,
+        "SK": 2.3298754245340323e-18,
+        "AB": 0.24500268832071967,
+        "BC": 0.2694408911792207
+      },
+      "time_weights": {
+        "2010Q1": 1.0029358316449132e-17,
+        "2010Q2": 0.21209718068340241,
+        "2010Q3": 0.0,
+        "2010Q4": 0.2357599203480467,
+        "2011Q1": 0.0,
+        "2011Q2": 0.0,
+        "2011Q3": 7.340792946546647e-17,
+        "2011Q4": 7.890024607994027e-17,
+        "2012Q1": 1.8418030844680554e-16,
+        "2012Q2": 2.8979616525923995e-17,
+        "2012Q3": 5.602015853745261e-17,
+        "2012Q4": 0.0,
+        "2013Q1": 0.0,
+        "2013Q2": 0.0,
+        "2013Q3": 3.5197511894884024e-17,
+        "2013Q4": 0.0,
+        "2014Q1": 0.0,
+        "2014Q2": 0.0,
+        "2014Q3": 1.1474565009796872e-16,
+        "2014Q4": 0.0,
+        "2015Q1": 0.5521428989685511,
+        "2015Q2": 0.0,
+        "2015Q3": 0.0,
+        "2015Q4": 4.621670734960239e-17
+      },
+      "noise_sd": 0.23408660670085327,
+      "zeta_unit": 0.3936851768673073,
+      "zeta_time": 2.3408660670085327e-07,
+      "unit_fit": {
+        "intercept": -2.223633764197018,
+        "objective": 0.06673420124583768,
+        "simplex_sum": 1.0,
+        "minimum_weight": 2.3298754245340323e-18,
+        "frank_wolfe_gap": 8.658504468961326e-12,
+        "success": true,
+        "residual_rmse": 0.16510565269219774
+      },
+      "time_fit": {
+        "intercept": 0.21696435192671082,
+        "objective": 0.11592033985545416,
+        "simplex_sum": 1.0000000000000009,
+        "minimum_weight": 0.0,
+        "frank_wolfe_gap": 2.043915259264395e-09,
+        "success": true,
+        "residual_rmse": 0.3404707621153861
+      },
+      "weighted_regression_identity_error": 6.938893903907228e-16,
+      "pre_gap_linear_slope_per_quarter": -0.015041818069046071,
+      "series": [
+        {
+          "period": "2010Q1",
+          "post": false,
+          "ns_log": 11.551569088562433,
+          "weighted_donor_log": 13.636222757779803,
+          "centered_gap": 0.16423649966999765
+        },
+        {
+          "period": "2010Q2",
+          "post": false,
+          "ns_log": 12.007768037562883,
+          "weighted_donor_log": 13.792337515544792,
+          "centered_gap": 0.4643206909054589
+        },
+        {
+          "period": "2010Q3",
+          "post": false,
+          "ns_log": 11.613729616146838,
+          "weighted_donor_log": 13.713861070771049,
+          "centered_gap": 0.148758714263157
+        },
+        {
+          "period": "2010Q4",
+          "post": false,
+          "ns_log": 11.740475294367254,
+          "weighted_donor_log": 13.738283251400036,
+          "centered_gap": 0.25108221185458657
+        },
+        {
+          "period": "2011Q1",
+          "post": false,
+          "ns_log": 11.582255612906417,
+          "weighted_donor_log": 13.659350425442684,
+          "centered_gap": 0.17179535635110188
+        },
+        {
+          "period": "2011Q2",
+          "post": false,
+          "ns_log": 11.698308995800003,
+          "weighted_donor_log": 13.709609102753413,
+          "centered_gap": 0.23759006193395837
+        },
+        {
+          "period": "2011Q3",
+          "post": false,
+          "ns_log": 11.544395061839623,
+          "weighted_donor_log": 13.734236211225607,
+          "centered_gap": 0.059049019501384414
+        },
+        {
+          "period": "2011Q4",
+          "post": false,
+          "ns_log": 11.481176766655649,
+          "weighted_donor_log": 13.74137282796298,
+          "centered_gap": -0.011305892419962937
+        },
+        {
+          "period": "2012Q1",
+          "post": false,
+          "ns_log": 11.299212307385105,
+          "weighted_donor_log": 13.66463776824888,
+          "centered_gap": -0.1165352919764091
+        },
+        {
+          "period": "2012Q2",
+          "post": false,
+          "ns_log": 11.392338501981111,
+          "weighted_donor_log": 13.751054073503191,
+          "centered_gap": -0.10982540263471119
+        },
+        {
+          "period": "2012Q3",
+          "post": false,
+          "ns_log": 11.41134667844111,
+          "weighted_donor_log": 13.80947466462478,
+          "centered_gap": -0.14923781729630203
+        },
+        {
+          "period": "2012Q4",
+          "post": false,
+          "ns_log": 11.401144381509479,
+          "weighted_donor_log": 13.758544653072937,
+          "centered_gap": -0.10851010267608974
+        },
+        {
+          "period": "2013Q1",
+          "post": false,
+          "ns_log": 11.661793645504963,
+          "weighted_donor_log": 13.798940309927877,
+          "centered_gap": 0.11174350446445391
+        },
+        {
+          "period": "2013Q2",
+          "post": false,
+          "ns_log": 11.71615198244408,
+          "weighted_donor_log": 13.946394396574796,
+          "centered_gap": 0.018647754756650592
+        },
+        {
+          "period": "2013Q3",
+          "post": false,
+          "ns_log": 11.814384695040138,
+          "weighted_donor_log": 13.902174530943514,
+          "centered_gap": 0.1611003329839944
+        },
+        {
+          "period": "2013Q4",
+          "post": false,
+          "ns_log": 11.655578875194164,
+          "weighted_donor_log": 13.906210995456872,
+          "centered_gap": -0.00174195137533939
+        },
+        {
+          "period": "2014Q1",
+          "post": false,
+          "ns_log": 11.472592933976488,
+          "weighted_donor_log": 13.883432728025262,
+          "centered_gap": -0.16194962516140787
+        },
+        {
+          "period": "2014Q2",
+          "post": false,
+          "ns_log": 11.652574357477231,
+          "weighted_donor_log": 14.04304012651696,
+          "centered_gap": -0.14157560015235848
+        },
+        {
+          "period": "2014Q3",
+          "post": false,
+          "ns_log": 11.789329175125323,
+          "weighted_donor_log": 13.999570868451352,
+          "centered_gap": 0.03864847556133899
+        },
+        {
+          "period": "2014Q4",
+          "post": false,
+          "ns_log": 11.77978729252863,
+          "weighted_donor_log": 14.004423902165723,
+          "centered_gap": 0.024253559250273504
+        },
+        {
+          "period": "2015Q1",
+          "post": false,
+          "ns_log": 11.423492977638675,
+          "weighted_donor_log": 13.957954566599028,
+          "centered_gap": -0.2855714200729862
+        },
+        {
+          "period": "2015Q2",
+          "post": false,
+          "ns_log": 11.814680546465711,
+          "weighted_donor_log": 14.066294301848167,
+          "centered_gap": -0.0027235864950876376
+        },
+        {
+          "period": "2015Q3",
+          "post": false,
+          "ns_log": 11.81985854201412,
+          "weighted_donor_log": 14.070453917783157,
+          "centered_gap": -0.0017052068816676424
+        },
+        {
+          "period": "2015Q4",
+          "post": false,
+          "ns_log": 11.723243114938564,
+          "weighted_donor_log": 14.126523855611623,
+          "centered_gap": -0.15439057178569104
+        },
+        {
+          "period": "2018Q1",
+          "post": true,
+          "ns_log": 11.90289107403144,
+          "weighted_donor_log": 13.995358489822488,
+          "centered_gap": 0.15642275309632137
+        },
+        {
+          "period": "2018Q2",
+          "post": true,
+          "ns_log": 11.995265190727032,
+          "weighted_donor_log": 14.202102921376492,
+          "centered_gap": 0.04205243823790905
+        },
+        {
+          "period": "2018Q3",
+          "post": true,
+          "ns_log": 12.00580908939778,
+          "weighted_donor_log": 14.157544008844539,
+          "centered_gap": 0.0971552494406085
+        },
+        {
+          "period": "2018Q4",
+          "post": true,
+          "ns_log": 11.766962849305783,
+          "weighted_donor_log": 14.03164381788956,
+          "centered_gap": -0.01579079969640862
+        },
+        {
+          "period": "2019Q1",
+          "post": true,
+          "ns_log": 11.863603463120795,
+          "weighted_donor_log": 13.98893674994741,
+          "centered_gap": 0.1235568820607531
+        },
+        {
+          "period": "2019Q2",
+          "post": true,
+          "ns_log": 11.96322371219131,
+          "weighted_donor_log": 14.20608228636945,
+          "centered_gap": 0.006031594709228649
+        },
+        {
+          "period": "2019Q3",
+          "post": true,
+          "ns_log": 12.072055420622544,
+          "weighted_donor_log": 14.103860483011736,
+          "centered_gap": 0.2170851064981738
+        },
+        {
+          "period": "2019Q4",
+          "post": true,
+          "ns_log": 11.967790075373161,
+          "weighted_donor_log": 14.053496362942862,
+          "centered_gap": 0.16318388131766692
+        }
+      ]
+    },
+    "MB": {
+      "estimate_log_points": 0.2422886289627546,
+      "ratio_change_percent": 27.41618997757167,
+      "orientation": "NS minus weighted covered provinces; relative exemption eligibility",
+      "pre": [
+        "2010Q1",
+        "2010Q2",
+        "2010Q3",
+        "2010Q4",
+        "2011Q1",
+        "2011Q2",
+        "2011Q3",
+        "2011Q4",
+        "2012Q1",
+        "2012Q2",
+        "2012Q3",
+        "2012Q4",
+        "2013Q1",
+        "2013Q2",
+        "2013Q3",
+        "2013Q4",
+        "2014Q1",
+        "2014Q2",
+        "2014Q3",
+        "2014Q4",
+        "2015Q1",
+        "2015Q2",
+        "2015Q3",
+        "2015Q4"
+      ],
+      "post": [
+        "2018Q1",
+        "2018Q2",
+        "2018Q3",
+        "2018Q4",
+        "2019Q1",
+        "2019Q2",
+        "2019Q3",
+        "2019Q4"
+      ],
+      "unit_weights": {
+        "NB": 0.324955198889195,
+        "QC": 0.14488728937985457,
+        "ON": 4.505585166884084e-17,
+        "SK": 2.149841207523345e-18,
+        "AB": 0.24261295980269348,
+        "BC": 0.28754455192825706
+      },
+      "time_weights": {
+        "2010Q1": 2.7138827709076145e-17,
+        "2010Q2": 0.0,
+        "2010Q3": 1.6906457948007383e-17,
+        "2010Q4": 1.97285508831382e-17,
+        "2011Q1": 0.0,
+        "2011Q2": 1.0636499227310537e-17,
+        "2011Q3": 1.824074659816972e-17,
+        "2011Q4": 0.0,
+        "2012Q1": 0.0,
+        "2012Q2": 0.0,
+        "2012Q3": 0.0,
+        "2012Q4": 0.0,
+        "2013Q1": 0.0,
+        "2013Q2": 0.0,
+        "2013Q3": 0.0,
+        "2013Q4": 0.0,
+        "2014Q1": 0.13224660463783394,
+        "2014Q2": 2.182419543456183e-16,
+        "2014Q3": 1.0039997786652146e-16,
+        "2014Q4": 1.2821429801636708e-17,
+        "2015Q1": 0.40667436263677775,
+        "2015Q2": 0.4403018695154115,
+        "2015Q3": 0.0,
+        "2015Q4": 0.020777163209976492
+      },
+      "noise_sd": 0.1555306559317707,
+      "zeta_unit": 0.2615703420701697,
+      "zeta_time": 1.555306559317707e-07,
+      "unit_fit": {
+        "intercept": -2.2186661865706085,
+        "objective": 0.044293608280864954,
+        "simplex_sum": 1.0000000000000002,
+        "minimum_weight": 2.149841207523345e-18,
+        "frank_wolfe_gap": 4.440892098500626e-16,
+        "success": true,
+        "residual_rmse": 0.16108486287169171
+      },
+      "time_fit": {
+        "intercept": 0.1416231876721099,
+        "objective": 0.010688536425616407,
+        "simplex_sum": 1.0,
+        "minimum_weight": 0.0,
+        "frank_wolfe_gap": 1.4910034595860822e-09,
+        "success": true,
+        "residual_rmse": 0.10338537820024228
+      },
+      "weighted_regression_identity_error": 7.188694084447889e-15,
+      "pre_gap_linear_slope_per_quarter": -0.013830522509557344,
+      "series": [
+        {
+          "period": "2010Q1",
+          "post": false,
+          "ns_log": 11.551569088562433,
+          "weighted_donor_log": 13.642100380037668,
+          "centered_gap": 0.2831353037510862
+        },
+        {
+          "period": "2010Q2",
+          "post": false,
+          "ns_log": 12.007768037562883,
+          "weighted_donor_log": 13.796768158276015,
+          "centered_gap": 0.58466647451319
+        },
+        {
+          "period": "2010Q3",
+          "post": false,
+          "ns_log": 11.613729616146838,
+          "weighted_donor_log": 13.723511863986676,
+          "centered_gap": 0.26388434738648137
+        },
+        {
+          "period": "2010Q4",
+          "post": false,
+          "ns_log": 11.740475294367254,
+          "weighted_donor_log": 13.73976453941926,
+          "centered_gap": 0.3743773501743153
+        },
+        {
+          "period": "2011Q1",
+          "post": false,
+          "ns_log": 11.582255612906417,
+          "weighted_donor_log": 13.655729250717819,
+          "centered_gap": 0.3001929574149198
+        },
+        {
+          "period": "2011Q2",
+          "post": false,
+          "ns_log": 11.698308995800003,
+          "weighted_donor_log": 13.712085076772569,
+          "centered_gap": 0.35989051425375607
+        },
+        {
+          "period": "2011Q3",
+          "post": false,
+          "ns_log": 11.544395061839623,
+          "weighted_donor_log": 13.735546106309489,
+          "centered_gap": 0.18251555075645598
+        },
+        {
+          "period": "2011Q4",
+          "post": false,
+          "ns_log": 11.481176766655649,
+          "weighted_donor_log": 13.744474097574802,
+          "centered_gap": 0.11036926430716676
+        },
+        {
+          "period": "2012Q1",
+          "post": false,
+          "ns_log": 11.299212307385105,
+          "weighted_donor_log": 13.668324879880792,
+          "centered_gap": 0.004554022730633989
+        },
+        {
+          "period": "2012Q2",
+          "post": false,
+          "ns_log": 11.392338501981111,
+          "weighted_donor_log": 13.75850712008964,
+          "centered_gap": 0.007497977117793653
+        },
+        {
+          "period": "2012Q3",
+          "post": false,
+          "ns_log": 11.41134667844111,
+          "weighted_donor_log": 13.815651363441038,
+          "centered_gap": -0.030638089773608712
+        },
+        {
+          "period": "2012Q4",
+          "post": false,
+          "ns_log": 11.401144381509479,
+          "weighted_donor_log": 13.756858237710777,
+          "centered_gap": 0.01795273902502359
+        },
+        {
+          "period": "2013Q1",
+          "post": false,
+          "ns_log": 11.661793645504963,
+          "weighted_donor_log": 13.796490284096091,
+          "centered_gap": 0.23896995663519327
+        },
+        {
+          "period": "2013Q2",
+          "post": false,
+          "ns_log": 11.71615198244408,
+          "weighted_donor_log": 13.941151360444128,
+          "centered_gap": 0.14866721722627396
+        },
+        {
+          "period": "2013Q3",
+          "post": false,
+          "ns_log": 11.814384695040138,
+          "weighted_donor_log": 13.893333871061518,
+          "centered_gap": 0.2947174192049413
+        },
+        {
+          "period": "2013Q4",
+          "post": false,
+          "ns_log": 11.655578875194164,
+          "weighted_donor_log": 13.898051744184826,
+          "centered_gap": 0.13119372623565972
+        },
+        {
+          "period": "2014Q1",
+          "post": false,
+          "ns_log": 11.472592933976488,
+          "weighted_donor_log": 13.866148228505583,
+          "centered_gap": -0.019888699302773816
+        },
+        {
+          "period": "2014Q2",
+          "post": false,
+          "ns_log": 11.652574357477231,
+          "weighted_donor_log": 14.027790502821993,
+          "centered_gap": -0.0015495501184421556
+        },
+        {
+          "period": "2014Q3",
+          "post": false,
+          "ns_log": 11.789329175125323,
+          "weighted_donor_log": 13.980298609382153,
+          "centered_gap": 0.18269716096949296
+        },
+        {
+          "period": "2014Q4",
+          "post": false,
+          "ns_log": 11.77978729252863,
+          "weighted_donor_log": 13.986298895655889,
+          "centered_gap": 0.16715499209906426
+        },
+        {
+          "period": "2015Q1",
+          "post": false,
+          "ns_log": 11.423492977638675,
+          "weighted_donor_log": 13.935836142047084,
+          "centered_gap": -0.1386765691820866
+        },
+        {
+          "period": "2015Q2",
+          "post": false,
+          "ns_log": 11.814680546465711,
+          "weighted_donor_log": 14.053691438279792,
+          "centered_gap": 0.13465570341224087
+        },
+        {
+          "period": "2015Q3",
+          "post": false,
+          "ns_log": 11.81985854201412,
+          "weighted_donor_log": 14.057209502190656,
+          "centered_gap": 0.13631563504978672
+        },
+        {
+          "period": "2015Q4",
+          "post": false,
+          "ns_log": 11.723243114938564,
+          "weighted_donor_log": 14.109555306314459,
+          "centered_gap": -0.012645596149575056
+        },
+        {
+          "period": "2018Q1",
+          "post": true,
+          "ns_log": 11.90289107403144,
+          "weighted_donor_log": 13.978681010984307,
+          "centered_gap": 0.2978766582734558
+        },
+        {
+          "period": "2018Q2",
+          "post": true,
+          "ns_log": 11.995265190727032,
+          "weighted_donor_log": 14.183435211995864,
+          "centered_gap": 0.1854965739574883
+        },
+        {
+          "period": "2018Q3",
+          "post": true,
+          "ns_log": 12.00580908939778,
+          "weighted_donor_log": 14.146266313856398,
+          "centered_gap": 0.2332093707677032
+        },
+        {
+          "period": "2018Q4",
+          "post": true,
+          "ns_log": 11.766962849305783,
+          "weighted_donor_log": 14.013613281108434,
+          "centered_gap": 0.1270161634236704
+        },
+        {
+          "period": "2019Q1",
+          "post": true,
+          "ns_log": 11.863603463120795,
+          "weighted_donor_log": 13.96358463190952,
+          "centered_gap": 0.2736854264375985
+        },
+        {
+          "period": "2019Q2",
+          "post": true,
+          "ns_log": 11.96322371219131,
+          "weighted_donor_log": 14.186048456112035,
+          "centered_gap": 0.15084185130559646
+        },
+        {
+          "period": "2019Q3",
+          "post": true,
+          "ns_log": 12.072055420622544,
+          "weighted_donor_log": 14.084466073698772,
+          "centered_gap": 0.36125594215009116
+        },
+        {
+          "period": "2019Q4",
+          "post": true,
+          "ns_log": 11.967790075373161,
+          "weighted_donor_log": 14.032529625213051,
+          "centered_gap": 0.308927045386433
+        }
+      ]
+    },
+    "SK": {
+      "estimate_log_points": -0.007852658014391167,
+      "ratio_change_percent": -0.7821906441952899,
+      "orientation": "NS minus weighted covered provinces; relative exemption eligibility",
+      "pre": [
+        "2010Q1",
+        "2010Q2",
+        "2010Q3",
+        "2010Q4",
+        "2011Q1",
+        "2011Q2",
+        "2011Q3",
+        "2011Q4",
+        "2012Q1",
+        "2012Q2",
+        "2012Q3",
+        "2012Q4",
+        "2013Q1",
+        "2013Q2",
+        "2013Q3",
+        "2013Q4",
+        "2014Q1",
+        "2014Q2",
+        "2014Q3",
+        "2014Q4",
+        "2015Q1",
+        "2015Q2",
+        "2015Q3",
+        "2015Q4"
+      ],
+      "post": [
+        "2018Q1",
+        "2018Q2",
+        "2018Q3",
+        "2018Q4",
+        "2019Q1",
+        "2019Q2",
+        "2019Q3",
+        "2019Q4"
+      ],
+      "unit_weights": {
+        "NB": 0.2943623471670423,
+        "QC": 0.1774197950840462,
+        "ON": 0.016814753837537326,
+        "MB": 1.0832954849874845e-17,
+        "AB": 0.24034430969506876,
+        "BC": 0.2710587942163055
+      },
+      "time_weights": {
+        "2010Q1": 0.0,
+        "2010Q2": 0.0,
+        "2010Q3": 6.551470112841712e-17,
+        "2010Q4": 0.6624357617071778,
+        "2011Q1": 0.0,
+        "2011Q2": 0.0,
+        "2011Q3": 0.0,
+        "2011Q4": 0.11483230871607664,
+        "2012Q1": 0.0,
+        "2012Q2": 0.0,
+        "2012Q3": 0.0,
+        "2012Q4": 0.0,
+        "2013Q1": 0.0,
+        "2013Q2": 9.449046488548547e-17,
+        "2013Q3": 0.0,
+        "2013Q4": 0.0,
+        "2014Q1": 0.0,
+        "2014Q2": 0.0,
+        "2014Q3": 0.0,
+        "2014Q4": 0.0,
+        "2015Q1": 0.22273192957674648,
+        "2015Q2": 2.070221509010398e-18,
+        "2015Q3": 0.0,
+        "2015Q4": 2.2634956377458382e-18
+      },
+      "noise_sd": 0.20634852209644733,
+      "zeta_unit": 0.3470354650476089,
+      "zeta_time": 2.0634852209644733e-07,
+      "unit_fit": {
+        "intercept": -2.2066240866632114,
+        "objective": 0.05783550691670304,
+        "simplex_sum": 1.0,
+        "minimum_weight": 1.0832954849874845e-17,
+        "frank_wolfe_gap": 4.4005725646778515e-08,
+        "success": true,
+        "residual_rmse": 0.16664183112223194
+      },
+      "time_fit": {
+        "intercept": 0.3815627165994684,
+        "objective": 0.06725607182689182,
+        "simplex_sum": 1.000000000000001,
+        "minimum_weight": 0.0,
+        "frank_wolfe_gap": 8.757487512944806e-10,
+        "success": true,
+        "residual_rmse": 0.25933775626944605
+      },
+      "weighted_regression_identity_error": 1.1015494072452725e-15,
+      "pre_gap_linear_slope_per_quarter": -0.015160902515896036,
+      "series": [
+        {
+          "period": "2010Q1",
+          "post": false,
+          "ns_log": 11.551569088562433,
+          "weighted_donor_log": 13.610820584075723,
+          "centered_gap": 0.0687264409862891
+        },
+        {
+          "period": "2010Q2",
+          "post": false,
+          "ns_log": 12.007768037562883,
+          "weighted_donor_log": 13.770615460372795,
+          "centered_gap": 0.3651305136896674
+        },
+        {
+          "period": "2010Q3",
+          "post": false,
+          "ns_log": 11.613729616146838,
+          "weighted_donor_log": 13.692334059466628,
+          "centered_gap": 0.049373493179787786
+        },
+        {
+          "period": "2010Q4",
+          "post": false,
+          "ns_log": 11.740475294367254,
+          "weighted_donor_log": 13.717571382598809,
+          "centered_gap": 0.15088184826802475
+        },
+        {
+          "period": "2011Q1",
+          "post": false,
+          "ns_log": 11.582255612906417,
+          "weighted_donor_log": 13.640515421608857,
+          "centered_gap": 0.06971812779713815
+        },
+        {
+          "period": "2011Q2",
+          "post": false,
+          "ns_log": 11.698308995800003,
+          "weighted_donor_log": 13.692589030209621,
+          "centered_gap": 0.1336979020899598
+        },
+        {
+          "period": "2011Q3",
+          "post": false,
+          "ns_log": 11.544395061839623,
+          "weighted_donor_log": 13.720317353673703,
+          "centered_gap": -0.047944355334502475
+        },
+        {
+          "period": "2011Q4",
+          "post": false,
+          "ns_log": 11.481176766655649,
+          "weighted_donor_log": 13.727755517618935,
+          "centered_gap": -0.11860081446370785
+        },
+        {
+          "period": "2012Q1",
+          "post": false,
+          "ns_log": 11.299212307385105,
+          "weighted_donor_log": 13.651195627990676,
+          "centered_gap": -0.22400538410599324
+        },
+        {
+          "period": "2012Q2",
+          "post": false,
+          "ns_log": 11.392338501981111,
+          "weighted_donor_log": 13.738979978778891,
+          "centered_gap": -0.218663540298202
+        },
+        {
+          "period": "2012Q3",
+          "post": false,
+          "ns_log": 11.41134667844111,
+          "weighted_donor_log": 13.797166308802318,
+          "centered_gap": -0.2578416938616286
+        },
+        {
+          "period": "2012Q4",
+          "post": false,
+          "ns_log": 11.401144381509479,
+          "weighted_donor_log": 13.74514523360223,
+          "centered_gap": -0.2160229155931752
+        },
+        {
+          "period": "2013Q1",
+          "post": false,
+          "ns_log": 11.661793645504963,
+          "weighted_donor_log": 13.78396740944129,
+          "centered_gap": 0.0058041725632485
+        },
+        {
+          "period": "2013Q2",
+          "post": false,
+          "ns_log": 11.71615198244408,
+          "weighted_donor_log": 13.929593661360682,
+          "centered_gap": -0.08546374241702459
+        },
+        {
+          "period": "2013Q3",
+          "post": false,
+          "ns_log": 11.814384695040138,
+          "weighted_donor_log": 13.887389843354548,
+          "centered_gap": 0.05497278818516804
+        },
+        {
+          "period": "2013Q4",
+          "post": false,
+          "ns_log": 11.655578875194164,
+          "weighted_donor_log": 13.891700068068548,
+          "centered_gap": -0.1081432563748077
+        },
+        {
+          "period": "2014Q1",
+          "post": false,
+          "ns_log": 11.472592933976488,
+          "weighted_donor_log": 13.865311985899547,
+          "centered_gap": -0.26474111542348133
+        },
+        {
+          "period": "2014Q2",
+          "post": false,
+          "ns_log": 11.652574357477231,
+          "weighted_donor_log": 14.025030015913064,
+          "centered_gap": -0.2444777219362564
+        },
+        {
+          "period": "2014Q3",
+          "post": false,
+          "ns_log": 11.789329175125323,
+          "weighted_donor_log": 13.980144693683016,
+          "centered_gap": -0.06283758205811729
+        },
+        {
+          "period": "2014Q4",
+          "post": false,
+          "ns_log": 11.77978729252863,
+          "weighted_donor_log": 13.986175177199199,
+          "centered_gap": -0.07840994817099123
+        },
+        {
+          "period": "2015Q1",
+          "post": false,
+          "ns_log": 11.423492977638675,
+          "weighted_donor_log": 13.93906835878299,
+          "centered_gap": -0.38759744464473833
+        },
+        {
+          "period": "2015Q2",
+          "post": false,
+          "ns_log": 11.814680546465711,
+          "weighted_donor_log": 14.049794586109591,
+          "centered_gap": -0.10713610314430255
+        },
+        {
+          "period": "2015Q3",
+          "post": false,
+          "ns_log": 11.81985854201412,
+          "weighted_donor_log": 14.054019190879444,
+          "centered_gap": -0.10618271236574728
+        },
+        {
+          "period": "2015Q4",
+          "post": false,
+          "ns_log": 11.723243114938564,
+          "weighted_donor_log": 14.10896561193202,
+          "centered_gap": -0.25774456049387595
+        },
+        {
+          "period": "2018Q1",
+          "post": true,
+          "ns_log": 11.90289107403144,
+          "weighted_donor_log": 13.982354267067123,
+          "centered_gap": 0.04851474346389395
+        },
+        {
+          "period": "2018Q2",
+          "post": true,
+          "ns_log": 11.995265190727032,
+          "weighted_donor_log": 14.187248207423188,
+          "centered_gap": -0.06400508019657813
+        },
+        {
+          "period": "2018Q3",
+          "post": true,
+          "ns_log": 12.00580908939778,
+          "weighted_donor_log": 14.143687228738614,
+          "centered_gap": -0.0099002028412567
+        },
+        {
+          "period": "2018Q4",
+          "post": true,
+          "ns_log": 11.766962849305783,
+          "weighted_donor_log": 14.017773799795606,
+          "centered_gap": -0.12283301399024538
+        },
+        {
+          "period": "2019Q1",
+          "post": true,
+          "ns_log": 11.863603463120795,
+          "weighted_donor_log": 13.973929949427276,
+          "centered_gap": 0.017651450193095997
+        },
+        {
+          "period": "2019Q2",
+          "post": true,
+          "ns_log": 11.96322371219131,
+          "weighted_donor_log": 14.191904294806427,
+          "centered_gap": -0.10070264611554158
+        },
+        {
+          "period": "2019Q3",
+          "post": true,
+          "ns_log": 12.072055420622544,
+          "weighted_donor_log": 14.088932539799863,
+          "centered_gap": 0.11110081732225652
+        },
+        {
+          "period": "2019Q4",
+          "post": true,
+          "ns_log": 11.967790075373161,
+          "weighted_donor_log": 14.038415343823491,
+          "centered_gap": 0.05735266804924777
+        }
+      ]
+    },
+    "AB": {
+      "estimate_log_points": 0.15470227490165644,
+      "ratio_change_percent": 16.731037176942554,
+      "orientation": "NS minus weighted covered provinces; relative exemption eligibility",
+      "pre": [
+        "2010Q1",
+        "2010Q2",
+        "2010Q3",
+        "2010Q4",
+        "2011Q1",
+        "2011Q2",
+        "2011Q3",
+        "2011Q4",
+        "2012Q1",
+        "2012Q2",
+        "2012Q3",
+        "2012Q4",
+        "2013Q1",
+        "2013Q2",
+        "2013Q3",
+        "2013Q4",
+        "2014Q1",
+        "2014Q2",
+        "2014Q3",
+        "2014Q4",
+        "2015Q1",
+        "2015Q2",
+        "2015Q3",
+        "2015Q4"
+      ],
+      "post": [
+        "2018Q1",
+        "2018Q2",
+        "2018Q3",
+        "2018Q4",
+        "2019Q1",
+        "2019Q2",
+        "2019Q3",
+        "2019Q4"
+      ],
+      "unit_weights": {
+        "NB": 0.3368965416728592,
+        "QC": 0.24279851089045662,
+        "ON": 0.09172467046549426,
+        "MB": 0.0,
+        "SK": 5.21129375666578e-18,
+        "BC": 0.32858027697118997
+      },
+      "time_weights": {
+        "2010Q1": 0.0,
+        "2010Q2": 0.0,
+        "2010Q3": 8.54414018226184e-17,
+        "2010Q4": 0.3763932727595923,
+        "2011Q1": 0.0,
+        "2011Q2": 0.0,
+        "2011Q3": 0.0,
+        "2011Q4": 0.0,
+        "2012Q1": 0.0,
+        "2012Q2": 0.0,
+        "2012Q3": 0.0,
+        "2012Q4": 0.0,
+        "2013Q1": 1.2609607034738314e-16,
+        "2013Q2": 0.0,
+        "2013Q3": 1.8150519508237364e-17,
+        "2013Q4": 0.0,
+        "2014Q1": 0.0,
+        "2014Q2": 1.8717175846028454e-16,
+        "2014Q3": 3.7872366602116664e-18,
+        "2014Q4": 0.0,
+        "2015Q1": 0.6236067272404097,
+        "2015Q2": 0.0,
+        "2015Q3": 0.0,
+        "2015Q4": 4.0478875301906904e-16
+      },
+      "noise_sd": 0.23411305605136415,
+      "zeta_unit": 0.39372965919536806,
+      "zeta_time": 2.3411305605136415e-07,
+      "unit_fit": {
+        "intercept": -2.278955963098621,
+        "objective": 0.07752466377868886,
+        "simplex_sum": 1.0,
+        "minimum_weight": 0.0,
+        "frank_wolfe_gap": 5.485640233726663e-09,
+        "success": true,
+        "residual_rmse": 0.1809683460246628
+      },
+      "time_fit": {
+        "intercept": 0.27028118844358495,
+        "objective": 0.14293518169448474,
+        "simplex_sum": 1.0000000000000027,
+        "minimum_weight": 0.0,
+        "frank_wolfe_gap": 3.3306690738754696e-16,
+        "success": true,
+        "residual_rmse": 0.3780676945924572
+      },
+      "weighted_regression_identity_error": 2.6367796834847468e-15,
+      "pre_gap_linear_slope_per_quarter": -0.016550909874101283,
+      "series": [
+        {
+          "period": "2010Q1",
+          "post": false,
+          "ns_log": 11.551569088562433,
+          "weighted_donor_log": 13.636188097458154,
+          "centered_gap": 0.2652746336473508
+        },
+        {
+          "period": "2010Q2",
+          "post": false,
+          "ns_log": 12.007768037562883,
+          "weighted_donor_log": 13.782881007879986,
+          "centered_gap": 0.5747806722259656
+        },
+        {
+          "period": "2010Q3",
+          "post": false,
+          "ns_log": 11.613729616146838,
+          "weighted_donor_log": 13.701842519314136,
+          "centered_gap": 0.2617807393757743
+        },
+        {
+          "period": "2010Q4",
+          "post": false,
+          "ns_log": 11.740475294367254,
+          "weighted_donor_log": 13.734650875905087,
+          "centered_gap": 0.3557180610052373
+        },
+        {
+          "period": "2011Q1",
+          "post": false,
+          "ns_log": 11.582255612906417,
+          "weighted_donor_log": 13.716852321421857,
+          "centered_gap": 0.21529693402763206
+        },
+        {
+          "period": "2011Q2",
+          "post": false,
+          "ns_log": 11.698308995800003,
+          "weighted_donor_log": 13.782800918867917,
+          "centered_gap": 0.26540171947515523
+        },
+        {
+          "period": "2011Q3",
+          "post": false,
+          "ns_log": 11.544395061839623,
+          "weighted_donor_log": 13.809947097754058,
+          "centered_gap": 0.08434160662863333
+        },
+        {
+          "period": "2011Q4",
+          "post": false,
+          "ns_log": 11.481176766655649,
+          "weighted_donor_log": 13.82088417578813,
+          "centered_gap": 0.010186233410590884
+        },
+        {
+          "period": "2012Q1",
+          "post": false,
+          "ns_log": 11.299212307385105,
+          "weighted_donor_log": 13.743863871746962,
+          "centered_gap": -0.09475792181878662
+        },
+        {
+          "period": "2012Q2",
+          "post": false,
+          "ns_log": 11.392338501981111,
+          "weighted_donor_log": 13.84086743011824,
+          "centered_gap": -0.09863528559405887
+        },
+        {
+          "period": "2012Q3",
+          "post": false,
+          "ns_log": 11.41134667844111,
+          "weighted_donor_log": 13.862993230817006,
+          "centered_gap": -0.10175290983282581
+        },
+        {
+          "period": "2012Q4",
+          "post": false,
+          "ns_log": 11.401144381509479,
+          "weighted_donor_log": 13.857389649389983,
+          "centered_gap": -0.1063516253374357
+        },
+        {
+          "period": "2013Q1",
+          "post": false,
+          "ns_log": 11.661793645504963,
+          "weighted_donor_log": 13.89298373923226,
+          "centered_gap": 0.11870354881577283
+        },
+        {
+          "period": "2013Q2",
+          "post": false,
+          "ns_log": 11.71615198244408,
+          "weighted_donor_log": 13.998915689075378,
+          "centered_gap": 0.06712993591177385
+        },
+        {
+          "period": "2013Q3",
+          "post": false,
+          "ns_log": 11.814384695040138,
+          "weighted_donor_log": 13.993046000118436,
+          "centered_gap": 0.17123233746477018
+        },
+        {
+          "period": "2013Q4",
+          "post": false,
+          "ns_log": 11.655578875194164,
+          "weighted_donor_log": 13.998298500745886,
+          "centered_gap": 0.00717401699134923
+        },
+        {
+          "period": "2014Q1",
+          "post": false,
+          "ns_log": 11.472592933976488,
+          "weighted_donor_log": 13.943757991014083,
+          "centered_gap": -0.12127141449452639
+        },
+        {
+          "period": "2014Q2",
+          "post": false,
+          "ns_log": 11.652574357477231,
+          "weighted_donor_log": 14.120640709704212,
+          "centered_gap": -0.11817270968390803
+        },
+        {
+          "period": "2014Q3",
+          "post": false,
+          "ns_log": 11.789329175125323,
+          "weighted_donor_log": 14.0560389008952,
+          "centered_gap": 0.08318391677319381
+        },
+        {
+          "period": "2014Q4",
+          "post": false,
+          "ns_log": 11.77978729252863,
+          "weighted_donor_log": 14.062501824604478,
+          "centered_gap": 0.06717911046722014
+        },
+        {
+          "period": "2015Q1",
+          "post": false,
+          "ns_log": 11.423492977638675,
+          "weighted_donor_log": 13.988089058935,
+          "centered_gap": -0.21470243875325368
+        },
+        {
+          "period": "2015Q2",
+          "post": false,
+          "ns_log": 11.814680546465711,
+          "weighted_donor_log": 14.128772000657584,
+          "centered_gap": 0.035802188351199415
+        },
+        {
+          "period": "2015Q3",
+          "post": false,
+          "ns_log": 11.81985854201412,
+          "weighted_donor_log": 14.108762495206879,
+          "centered_gap": 0.06098968935031257
+        },
+        {
+          "period": "2015Q4",
+          "post": false,
+          "ns_log": 11.723243114938564,
+          "weighted_donor_log": 14.159163489222088,
+          "centered_gap": -0.08602673174045394
+        },
+        {
+          "period": "2018Q1",
+          "post": true,
+          "ns_log": 11.90289107403144,
+          "weighted_donor_log": 14.086858644164334,
+          "centered_gap": 0.16592607241017943
+        },
+        {
+          "period": "2018Q2",
+          "post": true,
+          "ns_log": 11.995265190727032,
+          "weighted_donor_log": 14.23882382111551,
+          "centered_gap": 0.10633501215459118
+        },
+        {
+          "period": "2018Q3",
+          "post": true,
+          "ns_log": 12.00580908939778,
+          "weighted_donor_log": 14.191852408491638,
+          "centered_gap": 0.16385032344921013
+        },
+        {
+          "period": "2018Q4",
+          "post": true,
+          "ns_log": 11.766962849305783,
+          "weighted_donor_log": 14.08206126270402,
+          "centered_gap": 0.03479522914483146
+        },
+        {
+          "period": "2019Q1",
+          "post": true,
+          "ns_log": 11.863603463120795,
+          "weighted_donor_log": 14.052339767522371,
+          "centered_gap": 0.16115733814149413
+        },
+        {
+          "period": "2019Q2",
+          "post": true,
+          "ns_log": 11.96322371219131,
+          "weighted_donor_log": 14.250859575197127,
+          "centered_gap": 0.06225777953725098
+        },
+        {
+          "period": "2019Q3",
+          "post": true,
+          "ns_log": 12.072055420622544,
+          "weighted_donor_log": 14.12989687699114,
+          "centered_gap": 0.2920521861744745
+        },
+        {
+          "period": "2019Q4",
+          "post": true,
+          "ns_log": 11.967790075373161,
+          "weighted_donor_log": 14.06643945971501,
+          "centered_gap": 0.25124425820121976
+        }
+      ]
+    },
+    "BC": {
+      "estimate_log_points": 0.08962166884445111,
+      "ratio_change_percent": 9.376040178123429,
+      "orientation": "NS minus weighted covered provinces; relative exemption eligibility",
+      "pre": [
+        "2010Q1",
+        "2010Q2",
+        "2010Q3",
+        "2010Q4",
+        "2011Q1",
+        "2011Q2",
+        "2011Q3",
+        "2011Q4",
+        "2012Q1",
+        "2012Q2",
+        "2012Q3",
+        "2012Q4",
+        "2013Q1",
+        "2013Q2",
+        "2013Q3",
+        "2013Q4",
+        "2014Q1",
+        "2014Q2",
+        "2014Q3",
+        "2014Q4",
+        "2015Q1",
+        "2015Q2",
+        "2015Q3",
+        "2015Q4"
+      ],
+      "post": [
+        "2018Q1",
+        "2018Q2",
+        "2018Q3",
+        "2018Q4",
+        "2019Q1",
+        "2019Q2",
+        "2019Q3",
+        "2019Q4"
+      ],
+      "unit_weights": {
+        "NB": 0.3585139748191369,
+        "QC": 0.2409023917412869,
+        "ON": 0.08979672666818006,
+        "MB": 1.5832054010853646e-17,
+        "SK": 1.6749158393453764e-18,
+        "AB": 0.31078690677139614
+      },
+      "time_weights": {
+        "2010Q1": 3.00536118712293e-17,
+        "2010Q2": 2.5751565139215006e-16,
+        "2010Q3": 0.0,
+        "2010Q4": 0.4053237768800495,
+        "2011Q1": 5.615766532665797e-17,
+        "2011Q2": 0.0,
+        "2011Q3": 0.0,
+        "2011Q4": 0.0,
+        "2012Q1": 1.722116014347682e-16,
+        "2012Q2": 0.0,
+        "2012Q3": 0.0,
+        "2012Q4": 1.9101657374092625e-18,
+        "2013Q1": 0.0,
+        "2013Q2": 0.0,
+        "2013Q3": 0.0,
+        "2013Q4": 0.0,
+        "2014Q1": 0.0,
+        "2014Q2": 1.035271094446217e-16,
+        "2014Q3": 9.47098365985094e-17,
+        "2014Q4": 2.156304266288357e-17,
+        "2015Q1": 0.5946762231199514,
+        "2015Q2": 1.8848907075117172e-18,
+        "2015Q3": 9.322770503316309e-17,
+        "2015Q4": 0.0
+      },
+      "noise_sd": 0.23469922322650735,
+      "zeta_unit": 0.39471547094800274,
+      "zeta_time": 2.3469922322650735e-07,
+      "unit_fit": {
+        "intercept": -1.7467504294525575,
+        "objective": 0.08061436088956997,
+        "simplex_sum": 1.0,
+        "minimum_weight": 1.6749158393453764e-18,
+        "frank_wolfe_gap": 2.807905574719882e-10,
+        "success": true,
+        "residual_rmse": 0.18772980388210667
+      },
+      "time_fit": {
+        "intercept": 0.3175059386228174,
+        "objective": 0.13718153346563441,
+        "simplex_sum": 1.0000000000000018,
+        "minimum_weight": 0.0,
+        "frank_wolfe_gap": 0.0,
+        "success": true,
+        "residual_rmse": 0.3703802552318439
+      },
+      "weighted_regression_identity_error": 4.704570066849101e-15,
+      "pre_gap_linear_slope_per_quarter": -0.019136170335652417,
+      "series": [
+        {
+          "period": "2010Q1",
+          "post": false,
+          "ns_log": 11.551569088562433,
+          "weighted_donor_log": 13.04284284111061,
+          "centered_gap": 0.3686237125338063
+        },
+        {
+          "period": "2010Q2",
+          "post": false,
+          "ns_log": 12.007768037562883,
+          "weighted_donor_log": 13.223182173205517,
+          "centered_gap": 0.6444833294393522
+        },
+        {
+          "period": "2010Q3",
+          "post": false,
+          "ns_log": 11.613729616146838,
+          "weighted_donor_log": 13.180262028213114,
+          "centered_gap": 0.2933650530157059
+        },
+        {
+          "period": "2010Q4",
+          "post": false,
+          "ns_log": 11.740475294367254,
+          "weighted_donor_log": 13.271927211046656,
+          "centered_gap": 0.328445548402583
+        },
+        {
+          "period": "2011Q1",
+          "post": false,
+          "ns_log": 11.582255612906417,
+          "weighted_donor_log": 13.174640842459365,
+          "centered_gap": 0.2675122355290369
+        },
+        {
+          "period": "2011Q2",
+          "post": false,
+          "ns_log": 11.698308995800003,
+          "weighted_donor_log": 13.243717282835782,
+          "centered_gap": 0.3144891780462078
+        },
+        {
+          "period": "2011Q3",
+          "post": false,
+          "ns_log": 11.544395061839623,
+          "weighted_donor_log": 13.270286673367822,
+          "centered_gap": 0.13400585355378491
+        },
+        {
+          "period": "2011Q4",
+          "post": false,
+          "ns_log": 11.481176766655649,
+          "weighted_donor_log": 13.264361255663257,
+          "centered_gap": 0.07671297607437633
+        },
+        {
+          "period": "2012Q1",
+          "post": false,
+          "ns_log": 11.299212307385105,
+          "weighted_donor_log": 13.180783351714696,
+          "centered_gap": -0.021673579247607266
+        },
+        {
+          "period": "2012Q2",
+          "post": false,
+          "ns_log": 11.392338501981111,
+          "weighted_donor_log": 13.269962008096822,
+          "centered_gap": -0.017726041033726547
+        },
+        {
+          "period": "2012Q3",
+          "post": false,
+          "ns_log": 11.41134667844111,
+          "weighted_donor_log": 13.302888691146926,
+          "centered_gap": -0.03164454762383362
+        },
+        {
+          "period": "2012Q4",
+          "post": false,
+          "ns_log": 11.401144381509479,
+          "weighted_donor_log": 13.28883403420467,
+          "centered_gap": -0.027792187613207675
+        },
+        {
+          "period": "2013Q1",
+          "post": false,
+          "ns_log": 11.661793645504963,
+          "weighted_donor_log": 13.313505451797667,
+          "centered_gap": 0.2081856587892783
+        },
+        {
+          "period": "2013Q2",
+          "post": false,
+          "ns_log": 11.71615198244408,
+          "weighted_donor_log": 13.460523024155059,
+          "centered_gap": 0.11552642337100738
+        },
+        {
+          "period": "2013Q3",
+          "post": false,
+          "ns_log": 11.814384695040138,
+          "weighted_donor_log": 13.458847575446509,
+          "centered_gap": 0.21543458467561183
+        },
+        {
+          "period": "2013Q4",
+          "post": false,
+          "ns_log": 11.655578875194164,
+          "weighted_donor_log": 13.462600453235396,
+          "centered_gap": 0.05287588704075108
+        },
+        {
+          "period": "2014Q1",
+          "post": false,
+          "ns_log": 11.472592933976488,
+          "weighted_donor_log": 13.457349003901063,
+          "centered_gap": -0.12485860484259104
+        },
+        {
+          "period": "2014Q2",
+          "post": false,
+          "ns_log": 11.652574357477231,
+          "weighted_donor_log": 13.578339501479006,
+          "centered_gap": -0.06586767891978984
+        },
+        {
+          "period": "2014Q3",
+          "post": false,
+          "ns_log": 11.789329175125323,
+          "weighted_donor_log": 13.538013776341366,
+          "centered_gap": 0.11121286386594131
+        },
+        {
+          "period": "2014Q4",
+          "post": false,
+          "ns_log": 11.77978729252863,
+          "weighted_donor_log": 13.553481369386066,
+          "centered_gap": 0.08620338822454765
+        },
+        {
+          "period": "2015Q1",
+          "post": false,
+          "ns_log": 11.423492977638675,
+          "weighted_donor_log": 13.507254765863639,
+          "centered_gap": -0.2238643231429791
+        },
+        {
+          "period": "2015Q2",
+          "post": false,
+          "ns_log": 11.814680546465711,
+          "weighted_donor_log": 13.63200081062877,
+          "centered_gap": 0.04257720091892625
+        },
+        {
+          "period": "2015Q3",
+          "post": false,
+          "ns_log": 11.81985854201412,
+          "weighted_donor_log": 13.614473014551544,
+          "centered_gap": 0.06528299254456083
+        },
+        {
+          "period": "2015Q4",
+          "post": false,
+          "ns_log": 11.723243114938564,
+          "weighted_donor_log": 13.679121648516132,
+          "centered_gap": -0.09598106849558374
+        },
+        {
+          "period": "2018Q1",
+          "post": true,
+          "ns_log": 11.90289107403144,
+          "weighted_donor_log": 13.60037829893082,
+          "centered_gap": 0.16241024018260464
+        },
+        {
+          "period": "2018Q2",
+          "post": true,
+          "ns_log": 11.995265190727032,
+          "weighted_donor_log": 13.793622269431266,
+          "centered_gap": 0.06154038637774906
+        },
+        {
+          "period": "2018Q3",
+          "post": true,
+          "ns_log": 12.00580908939778,
+          "weighted_donor_log": 13.713587913494624,
+          "centered_gap": 0.1521186409851374
+        },
+        {
+          "period": "2018Q4",
+          "post": true,
+          "ns_log": 11.766962849305783,
+          "weighted_donor_log": 13.641623894060965,
+          "centered_gap": -0.014763579673197968
+        },
+        {
+          "period": "2019Q1",
+          "post": true,
+          "ns_log": 11.863603463120795,
+          "weighted_donor_log": 13.642574532006591,
+          "centered_gap": 0.08092639619618924
+        },
+        {
+          "period": "2019Q2",
+          "post": true,
+          "ns_log": 11.96322371219131,
+          "weighted_donor_log": 13.833329673065185,
+          "centered_gap": -0.01020849579189087
+        },
+        {
+          "period": "2019Q3",
+          "post": true,
+          "ns_log": 12.072055420622544,
+          "weighted_donor_log": 13.751246866914459,
+          "centered_gap": 0.1807060187900713
+        },
+        {
+          "period": "2019Q4",
+          "post": true,
+          "ns_log": 11.967790075373161,
+          "weighted_donor_log": 13.723443796766198,
+          "centered_gap": 0.10424374368894607
+        }
+      ]
+    }
+  },
+  "time_weight_initialization_sensitivity": [
+    {
+      "seed": 0,
+      "estimate_log_points": 0.17106164287252845,
+      "objective": 0.1225510503633551
+    },
+    {
+      "seed": 1,
+      "estimate_log_points": 0.17106164287252623,
+      "objective": 0.12255105036335566
+    },
+    {
+      "seed": 2,
+      "estimate_log_points": 0.17106164287252756,
+      "objective": 0.12255105036335519
+    },
+    {
+      "seed": 3,
+      "estimate_log_points": 0.17106164287252845,
+      "objective": 0.1225510503633551
+    },
+    {
+      "seed": 4,
+      "estimate_log_points": 0.17106164287252712,
+      "objective": 0.12255105036335517
+    }
+  ],
+  "inference": "No standard errors, confidence intervals or significance claims. Diagnostics are descriptive.",
+  "causal_status": "Unverified parallel trends, no-spillover and exemption-composition premises; not promotion effect.",
+  "sources": {
+    "data": "https://catalogue.data.gov.bc.ca/dataset/ca3ad618-b023-4f22-b3f2-e9de1bee92d3/resource/c5b794b2-f067-46f4-9d75-5a9dff83573b/download/exp_softwood_exports.xlsx",
+    "method": "https://doi.org/10.1257/aer.20190159",
+    "recipe": "https://github.com/synth-inference/synthdid/blob/master/R/synthdid.R",
+    "objective": "https://github.com/synth-inference/synthdid/blob/master/R/solver.R"
+  }
+}

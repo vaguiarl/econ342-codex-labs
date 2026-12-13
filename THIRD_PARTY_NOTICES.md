@@ -84,3 +84,7 @@ authorized voice. The episode's complete audience-facing music credits are
 in [docs/podcast/music_credits.txt](docs/podcast/music_credits.txt), its audio
 metadata, the listening page, and the transcript. Repository text and code
 licences do not replace the third-party music licence.
+
+## B.C. softwood lumber research companion
+
+The [research companion](docs/showcase/research/) uses quantities from [BC Stats, International Commodity Exports Trade Data](https://open.canada.ca/data/en/dataset/ca3ad618-b023-4f22-b3f2-e9de1bee92d3), softwood workbook, December 2026 vintage. Adapted from Statistics Canada, International Trade Statistics. Contains information licensed under the [Open Government Licence – British Columbia](https://www2.gov.bc.ca/gov/content?id=A519A56BC2BF44E4A008B33FCF527F61). The source agencies do not endorse the analysis. Data preparation, methods, references and limits appear in the [replication notes](docs/showcase/research/README.md).

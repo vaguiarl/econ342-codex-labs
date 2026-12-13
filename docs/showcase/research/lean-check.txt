@@ -1,0 +1,20 @@
+$ lean +leanprover/lean4:v4.35.0 --version
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+$ lean +leanprover/lean4:v4.35.0 -o LeanDidPilot.olean LeanDidPilot.lean
+'LeanDidPilot.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanDidPilot.discover_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanDidPilot.discover_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanDidPilot.discovered_future_adoption' depends on axioms: [propext, Classical.choice, Quot.sound]
+$ lean +leanprover/lean4:v4.35.0 Cases.lean
+'target_0_validity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'target_0_comparators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'target_1_validity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'target_1_comparators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'target_2_validity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'target_2_comparators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'target_3_validity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'target_3_comparators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'target_4_validity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'target_4_comparators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'target_5_validity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'target_5_comparators' depends on axioms: [propext, Classical.choice, Quot.sound]

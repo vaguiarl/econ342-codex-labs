@@ -1,0 +1,100 @@
+"""Reproduce the research companion with Python 3.10+ and the two snapshot CSVs."""
+import csv
+import hashlib
+import json
+from math import exp, expm1, log, isclose
+from pathlib import Path
+from statistics import mean
+from itertools import product
+
+ROOT = Path(__file__).resolve().parent
+def rows(name):
+    with (ROOT / name).open() as f:
+        return [{key:int(v) for key,v in r.items()} for r in csv.DictReader(f)]
+
+def solve(base, loss, supply=1, demand=3, cut=0):
+    """Conditional export equilibrium. loss is a quantity fraction, cut a proportional Japanese landed-price reduction."""
+    world, us, jp = [base[k] for k in ('world','us','japan')]
+    assert supply>0 and demand>0 and 0<=loss<=1 and 0<=cut<1 and world>us+jp>0
+    other = world-us-jp
+    u = us*(1-loss)
+    def excess(p):
+        return world*p**supply - u - jp*(p*(1-cut))**(-demand) - other*p**(-demand)
+    low,high=0.001,100
+    assert excess(low)<0<excess(high)
+    for _ in range(100):
+        p=(low+high)/2
+        if excess(p)>0: high=p
+        else: low=p
+    supply_change=world*(p**supply-1)
+    japan_change=jp*((p*(1-cut))**(-demand)-1)
+    other_change=other*(p**(-demand)-1)
+    assert abs(supply_change + loss*us - japan_change - other_change) < 1e-5
+    return dict(p=p,us=-us*loss,japan=japan_change,other=other_change,total=supply_change,
+                threshold=1-(1+us*loss/jp)**(-1/demand))
+
+def estimate(panel, before, after, comparator):
+    # log of annual m³ then equal weight across years, orientation Nova Scotia less comparator
+    def change(k):
+        return mean(log(panel[y][k]) for y in after)-mean(log(panel[y][k]) for y in before)
+    a,b=change('NS'),change(comparator)
+    return dict(ns=100*expm1(a),comparison=100*expm1(b),logGap=a-b,relative=100*expm1(a-b))
+
+def calculate():
+    markets = rows('markets.csv')
+    quarters = rows('quarters.csv')
+    assert [r['year'] for r in markets]==list(range(2010,2026))
+    assert [(r['year'],r['quarter']) for r in quarters]==list(product(range(2010,2020),range(1,5)))
+    annual={y:{k:sum(r[k] for r in quarters if r['year']==y) for k in ('NS','NB','BC')} for y in range(2010,2020)}
+    for r in markets:
+        assert r['world'] > r['us']+r['japan']+r['china']+r['korea']
+    tests={}
+    for code in ('NB','BC'):
+        tests[code]={
+            'main':estimate(annual,[2014,2015],[2018,2019],code),
+            'placebo':estimate(annual,[2012,2013],[2014,2015],code),
+            'short':estimate(annual,[2015],[2018],code),
+            'earlier':estimate(annual,[2013,2014],[2018,2019],code)}
+    alt={year:row.copy() for year,row in annual.items()}
+    alt[2019]['BC']=markets[9]['us']
+    tests['BC']['alternateSheet']=estimate(alt,[2014,2015],[2018,2019],'BC')
+    back=[]
+    for x,y in zip(markets,markets[1:]):
+        gap=x['us']-y['us']
+        if gap<=0: continue
+        eq=solve(x,gap/x['us'])
+        back.append(dict(year=y['year'],lost=gap,observed=y['world']-x['world']+gap,model=eq['japan']+eq['other']))
+    for x,loss,s,d,cut in product(markets[-2:],(0,.1,.3),(.25,1,3),(1,3,6),(0,.1,.35)):
+        eq=solve(x,loss,s,d,cut)
+        if cut==0 and loss>0: assert eq['japan']>0 and eq['other']>0 and eq['total']<0
+        assert abs(solve(x,loss,s,d,eq['threshold'])['total']) < 1e-4
+        if loss==cut==0: assert isclose(eq['p'],1)
+    # Inverse identification exercise for the latest annual change.
+    a,b=markets[-2:]
+    q=b['world']/a['world']
+    n=(b['world']-b['us'])/(a['world']-a['us'])
+    for step in range(101):
+        p=q+(n**(-1/3)-q)*step/100
+        supply_shift, demand_shift=q/p,n*p**3
+        assert max(supply_shift,demand_shift)<=1+1e-10
+        assert isclose(a['world']*supply_shift*p,b['us']+(a['world']-a['us'])*demand_shift*p**(-3))
+    # Ordinary unweighted comparison on the same quarters and seven provinces as SDID.
+    donors=['NB','QC','ON','MB','SK','AB','BC']
+    def quarterly_gap(years):
+        return mean(log(r['NS'])-mean(log(r[k]) for k in donors) for r in quarters if r['year'] in years)
+    equal=100*expm1(quarterly_gap([2018,2019])-quarterly_gap(range(2010,2016)))
+    return dict(markets=markets,annual=annual,tests=tests,backtest=back,equal=equal,default=solve(markets[-2],.10))
+
+if __name__=='__main__':
+    data=calculate()
+    print(json.dumps({k:v for k,v in data.items() if k not in ('annual','markets')},indent=1))
+    synthetic=ROOT/'synthetic.json'
+    estimates=json.loads(synthetic.read_text())
+    assert estimates['data_sha256']==hashlib.sha256((ROOT/'quarters.csv').read_bytes()).hexdigest()
+    data['synthetic']={
+        'main':estimates['main']['ratio_change_percent'],
+        'placebo':estimates['pre_only_placebo']['ratio_change_percent'],
+        'leaveOne':{k:v['ratio_change_percent'] for k,v in estimates['leave_one_donor_out'].items()},
+        'weights':estimates['main']['unit_weights']
+    }
+    (ROOT/'results.js').write_text('// Generated by analysis.py from the accompanying data.\nwindow.lumberResults = '+json.dumps(data,indent=2,allow_nan=False)+';\n')

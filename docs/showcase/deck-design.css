@@ -1,0 +1,60 @@
+/* The public case reader. The private lecture theme is independent. */
+.showcase-deck {
+  --paper:#faf9f4; --ink:#102d32; --slate:#213f42; --accent:#a92a38; --muted:#496165;
+  --line:#ced8d1; --sfu-red:#ae263a; --deck-serif:Georgia,"Times New Roman",serif
+}
+.showcase-deck .deck,.showcase-deck .deck-toolbar,.showcase-deck .deck-controls { background:var(--paper); }
+.showcase-deck .deck-toolbar,.showcase-deck .deck-controls {padding-inline:3vw;}
+.showcase-deck .icon-button,.showcase-deck .nav-button,.showcase-deck .toolbar-link {background:transparent;border-radius:3px;}
+.showcase-deck .nav-button:hover,.showcase-deck .icon-button:hover,.showcase-deck .toolbar-link:hover {background:var(--ink);color:white}
+.showcase-deck .slide {padding:clamp(1.4rem,4.5vh,4rem) max(5vw, (100vw - 1380px)/2);grid-template-columns:minmax(0,1fr)}
+.showcase-deck .slide.is-active {align-content:safe center}
+.showcase-deck .slide h2,.showcase-deck .slide h1 {font-family:var(--deck-serif);font-weight:500;text-wrap:balance;letter-spacing:-.039em;}
+.showcase-deck .slide h2 {max-width:39ch;font-size:clamp(2rem,min(4.2vw,5.9vh),4.4rem);line-height:1.01;margin:.5rem 0 clamp(1rem,3vh,2.2rem)}
+.showcase-deck .slide p,.showcase-deck .slide li {font-size:clamp(1rem,min(1.41vw,2.45vh),1.36rem);line-height:1.45;}
+.showcase-deck .slide .slide-lead {font-size:clamp(1.08rem,min(1.6vw,2.65vh),1.5rem);line-height:1.42;margin-bottom:1em;font-weight:550}
+.showcase-deck .slide .showcase-aside {border-radius:0;background:#f0f1e9;border:0;border-top:2px solid var(--ink);margin:0}
+.showcase-deck .slide .showcase-aside p,.showcase-deck .slide .mechanism li {font-size:clamp(.94rem,1.1vw,1.1rem)}
+.showcase-deck .slide .mechanism li {background:var(--paper);border-color:#00776c}
+.showcase-deck .slide .slide-section-number {letter-spacing:.14em;font:700 .79rem/1.5 ui-monospace,Menlo,monospace;}
+.showcase-deck .slide li::marker {color:#00776c;}
+.showcase-deck .slide .slide-source {margin-top:clamp(.85rem,2.6vh,1.7rem);font-size:.84rem;line-height:1.45;}
+.showcase-deck .slide .showcase-columns:has(.df) {grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);}
+.showcase-deck .slide .showcase-columns {gap:clamp(1.4rem,4vw,5rem);}
+.showcase-deck .opening.is-active {grid-template-columns:1fr 1fr;align-items:center;gap:5vw;}
+.showcase-deck .opening h1 {font-size:clamp(2.25rem,min(4.95vw,7.8vh),5.7rem);line-height:1;margin:.35em 0 .25em}
+.showcase-deck .opening .project-copyright {font-size:.96rem;font-weight:700;color:#00685e;margin:.8em 0 1.6em}
+.showcase-deck .opening .open-art {margin:0;}
+.open-art img {display:block;width:100%;height:auto;}
+.showcase-deck .open-art .slide-source {margin:.7rem 0 0;border:none;padding:0}
+.open-jump {display:inline-block;font-weight:750;margin-top:.3em;text-underline-offset:.28em}
+.showcase-deck .slide .showcase-table th,.showcase-deck .slide .showcase-table td {padding:.48rem .45rem}
+.showcase-deck .slide .showcase-table {padding:1rem;}
+.showcase-deck .slide .showcase-table thead th {background:#dfe8e2}
+.showcase-deck .slide .showcase-table table {font-size:clamp(.91rem,1.12vw,1.08rem);}
+@media (max-width:900px) {
+ .showcase-deck .slide.is-active {align-content:start}
+ .showcase-deck .opening.is-active,.showcase-deck .slide .showcase-columns,.showcase-deck .slide .showcase-columns:has(.df){grid-template-columns:minmax(0,1fr);gap:1.6rem}
+ .showcase-deck .slide h2,.showcase-deck .slide h1 {font-size:clamp(2.1rem,5.9vw,3rem);}
+ .showcase-deck .deck-toolbar {grid-template-columns:auto 1fr}
+ .showcase-deck .deck-title {display:none}
+ .showcase-deck .toolbar-actions {justify-self:end}
+ .open-art img {max-width:32rem}
+}
+@media(max-width:550px) {
+ .showcase-deck .slide {padding:1.5rem 5vw 2rem}
+ .showcase-deck .toolbar-link.to-study {display:none}
+ .showcase-deck .deck-brand {font-size:.79rem}
+ .showcase-deck .deck-toolbar {gap:.25rem}
+ .showcase-deck .icon-button[data-action="overview"] {display:inline-block}
+ .showcase-deck .icon-button {min-width:1.88rem;padding:.14rem}
+ .showcase-deck .toolbar-actions {gap:.25rem}
+ .showcase-deck .slide .slide-section-number {font-size:.7rem}
+}
+@media print { .showcase-deck .opening .open-art img {max-width:50%} .df-reset,.open-jump{display:none} }
+.showcase-deck .slide:focus {outline:none}
+.showcase-deck .slide:focus-visible .slide-section-number {text-decoration:underline;text-underline-offset:.25em}
+@media screen and (max-width:760px) {
+  .showcase-deck .slide .df:has(input) { grid-row:1 }
+  .showcase-deck .df-control input { width:100% }
+}

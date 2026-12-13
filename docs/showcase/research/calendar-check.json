@@ -1,0 +1,333 @@
+{
+  "certificate_schema_version": "0.1",
+  "status": "kernel_checked",
+  "kernel_checked": true,
+  "finite_structure_verified": true,
+  "structural_status": "passed",
+  "causal_identification": "not_formalized",
+  "estimation": "not_implemented",
+  "inference": "not_formalized",
+  "checked_scope": [
+    "Nonnegative declared anticipation and supported target timing/observations",
+    "Distinct declared target/control cohort identifiers",
+    "Declared control observations at baseline and target period",
+    "Declared control adoption strictly after each date plus anticipation",
+    "Exact enumeration of all eligible cohorts within the supplied finite pool"
+  ],
+  "unchecked_scope": [
+    "Faithfulness of paper, protocol, code, and data extraction",
+    "Truth of treatment paths and the binary absorbing-treatment model",
+    "Truth of no anticipation, parallel trends, overlap, and other causal assumptions",
+    "Causal identification, potential outcomes, and estimation consistency",
+    "Outcome scales, data quality, missingness, spillovers, covariate adjustment",
+    "Estimator implementation, aggregation weights, uncertainty, and inference",
+    "Optimality or superiority of an eligible comparison or design"
+  ],
+  "diagnostic_scope": "Reason labels are Python diagnostics; Lean proves target validity and exact comparator lists.",
+  "axiom_whitelist": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axioms_reported": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "source_annotations": {
+    "validated": false,
+    "provenance": [
+      {
+        "status": "replicated",
+        "source": "quarters.csv, analysis.py, calculate()",
+        "description": "All four quarters in each retained year. Omit 2016 and 2017."
+      },
+      {
+        "status": "author_reported",
+        "source": "https://www.international.gc.ca/controls-controles/softwood-bois_oeuvre/other-autres/faq.aspx?lang=eng",
+        "description": "Atlantic Canada section. Eligibility applies to qualifying, certified lumber, from November 8, 2017."
+      }
+    ],
+    "assumptions": [
+      "Exposure is eligibility for the Atlantic exclusion in the new regime in full calendar years. 2018 is the first full year. Null means ineligible for that exclusion, not duty-free.",
+      "The two-year buffer omits the petition and provisional phase. It does not establish when behaviour changed.",
+      "Unresolved: aggregate proxies for certified flows, old regime, parallel untreated log changes, spillovers and other shocks. No check of synthetic or model weights, placebo or effects."
+    ]
+  },
+  "artifacts_sha256": {
+    "Cases.lean": "ba9ebb4cc39ffb7c846577dbb271ff66407d25ff0154031f3060850395252494",
+    "LeanDidPilot.lean": "ae21fc420e109462622848ba1e311163be4463053c41f5c84b49a3cf19103b23",
+    "LeanDidPilot.olean": "fd28e229d5b3f68263ed7477e28cc769cbda197eb91e55304aba416a820abefe",
+    "input.json": "b9f94145bb0bc1483ceddc25f08e80b04ce5087dd0759c3e1ffc553c983d9557",
+    "lean-check.log": "c8a375da13163365efab5df112ab64ba83e73a9f750341704ea8069225edde19",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "normalized-design.json": "a03eeb65aeebf57dfc0dd8bd70e1bc8facb8541bdc45aed3725ce38f8917f726"
+  },
+  "commands": [
+    [
+      "lean",
+      "+leanprover/lean4:v4.35.0",
+      "--version"
+    ],
+    [
+      "lean",
+      "+leanprover/lean4:v4.35.0",
+      "-o",
+      "LeanDidPilot.olean",
+      "LeanDidPilot.lean"
+    ],
+    [
+      "lean",
+      "+leanprover/lean4:v4.35.0",
+      "Cases.lean"
+    ]
+  ],
+  "targets": [
+    {
+      "index": 0,
+      "cohort": "NS",
+      "baseline": 2013,
+      "period": 2018,
+      "anticipation": 2,
+      "target_valid": true,
+      "status": "eligible_controls_found",
+      "target_diagnostic_reasons": [],
+      "comparators": [
+        "NB",
+        "BC"
+      ],
+      "candidates": [
+        {
+          "cohort": "NS",
+          "eligible": false,
+          "diagnostic_reasons": [
+            "self_comparison",
+            "control_period_in_treatment_or_anticipation_window"
+          ]
+        },
+        {
+          "cohort": "NB",
+          "eligible": true,
+          "diagnostic_reasons": []
+        },
+        {
+          "cohort": "BC",
+          "eligible": true,
+          "diagnostic_reasons": []
+        }
+      ],
+      "kernel_checked": true,
+      "theorems": [
+        "target_0_validity",
+        "target_0_comparators"
+      ]
+    },
+    {
+      "index": 1,
+      "cohort": "NS",
+      "baseline": 2013,
+      "period": 2019,
+      "anticipation": 2,
+      "target_valid": true,
+      "status": "eligible_controls_found",
+      "target_diagnostic_reasons": [],
+      "comparators": [
+        "NB",
+        "BC"
+      ],
+      "candidates": [
+        {
+          "cohort": "NS",
+          "eligible": false,
+          "diagnostic_reasons": [
+            "self_comparison",
+            "control_period_in_treatment_or_anticipation_window"
+          ]
+        },
+        {
+          "cohort": "NB",
+          "eligible": true,
+          "diagnostic_reasons": []
+        },
+        {
+          "cohort": "BC",
+          "eligible": true,
+          "diagnostic_reasons": []
+        }
+      ],
+      "kernel_checked": true,
+      "theorems": [
+        "target_1_validity",
+        "target_1_comparators"
+      ]
+    },
+    {
+      "index": 2,
+      "cohort": "NS",
+      "baseline": 2014,
+      "period": 2018,
+      "anticipation": 2,
+      "target_valid": true,
+      "status": "eligible_controls_found",
+      "target_diagnostic_reasons": [],
+      "comparators": [
+        "NB",
+        "BC"
+      ],
+      "candidates": [
+        {
+          "cohort": "NS",
+          "eligible": false,
+          "diagnostic_reasons": [
+            "self_comparison",
+            "control_period_in_treatment_or_anticipation_window"
+          ]
+        },
+        {
+          "cohort": "NB",
+          "eligible": true,
+          "diagnostic_reasons": []
+        },
+        {
+          "cohort": "BC",
+          "eligible": true,
+          "diagnostic_reasons": []
+        }
+      ],
+      "kernel_checked": true,
+      "theorems": [
+        "target_2_validity",
+        "target_2_comparators"
+      ]
+    },
+    {
+      "index": 3,
+      "cohort": "NS",
+      "baseline": 2014,
+      "period": 2019,
+      "anticipation": 2,
+      "target_valid": true,
+      "status": "eligible_controls_found",
+      "target_diagnostic_reasons": [],
+      "comparators": [
+        "NB",
+        "BC"
+      ],
+      "candidates": [
+        {
+          "cohort": "NS",
+          "eligible": false,
+          "diagnostic_reasons": [
+            "self_comparison",
+            "control_period_in_treatment_or_anticipation_window"
+          ]
+        },
+        {
+          "cohort": "NB",
+          "eligible": true,
+          "diagnostic_reasons": []
+        },
+        {
+          "cohort": "BC",
+          "eligible": true,
+          "diagnostic_reasons": []
+        }
+      ],
+      "kernel_checked": true,
+      "theorems": [
+        "target_3_validity",
+        "target_3_comparators"
+      ]
+    },
+    {
+      "index": 4,
+      "cohort": "NS",
+      "baseline": 2015,
+      "period": 2018,
+      "anticipation": 2,
+      "target_valid": true,
+      "status": "eligible_controls_found",
+      "target_diagnostic_reasons": [],
+      "comparators": [
+        "NB",
+        "BC"
+      ],
+      "candidates": [
+        {
+          "cohort": "NS",
+          "eligible": false,
+          "diagnostic_reasons": [
+            "self_comparison",
+            "control_period_in_treatment_or_anticipation_window"
+          ]
+        },
+        {
+          "cohort": "NB",
+          "eligible": true,
+          "diagnostic_reasons": []
+        },
+        {
+          "cohort": "BC",
+          "eligible": true,
+          "diagnostic_reasons": []
+        }
+      ],
+      "kernel_checked": true,
+      "theorems": [
+        "target_4_validity",
+        "target_4_comparators"
+      ]
+    },
+    {
+      "index": 5,
+      "cohort": "NS",
+      "baseline": 2015,
+      "period": 2019,
+      "anticipation": 2,
+      "target_valid": true,
+      "status": "eligible_controls_found",
+      "target_diagnostic_reasons": [],
+      "comparators": [
+        "NB",
+        "BC"
+      ],
+      "candidates": [
+        {
+          "cohort": "NS",
+          "eligible": false,
+          "diagnostic_reasons": [
+            "self_comparison",
+            "control_period_in_treatment_or_anticipation_window"
+          ]
+        },
+        {
+          "cohort": "NB",
+          "eligible": true,
+          "diagnostic_reasons": []
+        },
+        {
+          "cohort": "BC",
+          "eligible": true,
+          "diagnostic_reasons": []
+        }
+      ],
+      "kernel_checked": true,
+      "theorems": [
+        "target_5_validity",
+        "target_5_comparators"
+      ]
+    }
+  ],
+  "audit_level": "replication",
+  "counts": {
+    "cohorts": 3,
+    "target_cells": 6,
+    "candidate_control_checks": 18,
+    "eligible_links": 12,
+    "invalid_targets": 0,
+    "targets_without_eligible_controls": 0
+  },
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "lean_version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "verifier_sha256": "926f474f83dcb54a1f1bfb66090278c7be052e2df48345202223c547e806054d"
+}

@@ -13,6 +13,10 @@ In class, students explain trade models and do short calculations by hand. For t
 
 Lecture slides, study decks and the course podcast are available by request. [Request course materials](https://vaguiarl.github.io/econ342-codex-labs/#lecture-slides) or open [ECON 342 in SFU Canvas](https://canvas.sfu.ca/courses/16589/modules) as an enrolled student.
 
+## Research companion
+
+[Where did the lumber go?](https://vaguiarl.github.io/econ342-codex-labs/showcase/research/) compares the three B.C. lumber projects on common volumes. It includes an export market model, a test against sixteen years of shipments, and ordinary and synthetic difference-in-differences comparisons. The [replication guide](docs/showcase/research/) explains the calculation, the unstable results, and why they cannot establish a causal effect. The extension is separate from student-authored work.
+
 ## Available labs
 
 | Week | Lab | Main question |

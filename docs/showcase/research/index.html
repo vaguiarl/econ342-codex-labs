@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en-CA"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where did the lumber go? · ECON 342</title>
+<meta name="description" content="Three B.C. lumber proposals, 16 years of trade data, an interactive export market model and two historical comparisons.">
+<link rel="stylesheet" href="../../showcase/edition.css"><link rel="stylesheet" href="research.css"><script defer src="results.js"></script><script defer src="figures.js"></script></head>
+<body><header class="mast wrap"><a class="brand" href="../../"><b>ECON 342</b><span>International Trade</span></a>
+<nav aria-label="Main"><a href="../../">Course</a><a href="../../showcase/">Projects</a><a href="../../showcase/research/" aria-current="page">Research</a></nav></header>
+<main class="wrap">
+<noscript>Turn on JavaScript to explore the figures. The main results and links to data are also in the text.</noscript>
+<section class="hero">
+<div><p class="eyebrow">ECON 342 · Course research · December 2026</p>
+<h1>Where did the <em>lumber go?</em></h1>
+<p class="decklead">When B.C. mills ship less to the United States, do other buyers make up the difference? Between 2010 and 2025, U.S. shipments fell eight times. In <strong>six of those years</strong>, exports to the rest of the world fell too.</p>
+<p class="note">A new analysis for the course, inspired by three student memos. The historical comparisons and market model are separate from the students’ findings.</p></div>
+<figure class="paper"><h3>Shipments to other buyers</h3><p class="note">Change in annual shipments outside the U.S. · million m³</p>
+<div id="record"></div><figcaption>Each row is a year in which B.C. softwood exports to the U.S. fell. Select a year to see the two changes together.</figcaption>
+<div id="record-note" aria-live="polite"></div></figure>
+</section>
+<nav class="jump" aria-label="Research sections"><a href="#comparisons">01 · Compare the memos</a><a href="#market">02 · Run the model</a><a href="#evidence">03 · Check the evidence</a><a href="#policy">04 · Compare provinces</a><a href="#design">05 · Design a pilot</a></nav>
+<section class="chapter" id="comparisons"><div class="intro"><p class="eyebrow">01 / Three views of Japan</p>
+<h2>How big is the gap?</h2><p>A mill can win a profitable hotel contract and barely move provincial exports. Three teams looked at the same opportunity at different scales. Putting the volumes side by side shows why their recommendations can coexist.</p>
+<p class="note">This is a quantitative synthesis. The teams use overlapping data and study different decisions. Averaging their scenarios would give a misleading policy effect.</p></div>
+<div><figure><h3>Replacing a tenth of U.S. orders</h3>
+<div class="tools"><span>Annual baseline</span><div role="group" aria-label="Annual baseline"><button data-year="2024" aria-pressed="true">2024</button><button data-year="2025" aria-pressed="false">2025</button></div></div>
+<div id="bridge" aria-live="polite"></div>
+<figcaption>Each percentage is the additional growth needed if that market, or pair of markets, absorbs the whole loss. Each row is a separate scenario. The bars show existing B.C. shipments in m³.</figcaption></figure>
+</div>
+</section>
+<div class="voices">
+<article><h3><a href="../projects/bc-lumber-japan-pilot/#slide=5">A buyer for the next load</a></h3>
+<p>At 2024 volumes, Japan alone would need to buy about 116% more from B.C. Yamakiri and Sambhi would first test whether buyers return at a price the mill can accept.</p></article>
+<article><h3><a href="../projects/lumber-market-diversification/#slide=5">A case for public money</a></h3>
+<p>At 2025 volumes, Japan and South Korea together would need to buy 104% more. Khan and Hormez ask what extra sales a public dollar would actually create.</p></article>
+<article><h3><a href="../projects/japan-hotel-framing/#slide=8">A change to the blueprint</a></h3>
+<p>Takayama and an anonymous coauthor ask whether a builder would specify more wood. Their illustrative 5,000 m³ break-even volume is just 0.56% of the 2025 replacement target.</p></article>
+</div>
+<section class="experiment" id="market">
+<div class="intro"><p class="eyebrow">02 / Structural model · Scenario</p>
+<h2>What price clears the market?</h2>
+<p>Imagine U.S. buyers cancel orders. Mills can lower their price to find other buyers, cut the volume they offer for export, or do both. The price adjusts until export supply equals orders.</p>
+<p>Try lowering the delivered price in Japan through cheaper shipping. How much of the lost volume returns, and how much comes from other markets?</p></div>
+<div class="lab">
+<form id="model"><div class="tools"><strong>2024 baseline</strong><button type="reset">Reset</button></div>
+<label for="loss">Decline in U.S. orders <output for="loss"></output></label><input type="range" id="loss" min="0" max="30" value="10" step="1">
+<label for="cut">Delivered price cut in Japan <output for="cut"></output></label><input type="range" id="cut" min="0" max="40" value="0" step="1">
+<label for="demand">Demand elasticity, absolute value <output for="demand"></output></label><input type="range" id="demand" min="1" max="6" value="3" step=".25">
+<label for="supply">Export supply elasticity <output for="supply"></output></label><input type="range" id="supply" min=".25" max="3" value="1" step=".25">
+<p class="note">An elasticity of 3 means a 1% fall in price raises quantity demanded by about 3% for a small change. Both elasticities are assumptions. The Japan slider changes the price buyers face at a given mill price.</p>
+</form>
+<figure><h3>New equilibrium</h3>
+<div id="curves"></div>
+<figcaption>Both axes use 2024 as 100 and adjust to the scenario. The dashed demand curve shows original orders. The intersection of the solid curves gives the new price and total export volume.</figcaption></figure>
+</div>
+<div id="balance" aria-live="polite"></div>
+<details><summary>Equations, assumptions and what the model leaves out</summary>
+<p>Let <i>Q, U, J</i> be B.C.’s 2024 world, U.S. and Japan export volumes, with <i>R = Q − U − J</i>. Let <i>p</i> be the common mill price index relative to its baseline of one. Each destination keeps its own initial price level. The U.S. quantity falls by fraction <i>ℓ</i> and is fixed thereafter. Japan’s delivered price index becomes <i>p(1 − c)</i>. A fall in transport costs is one possible interpretation of <i>c</i>.</p>
+<p class="math">Q p<sup>η</sup> = U(1 − ℓ) + J [p(1 − c)]<sup>−ε</sup> + R p<sup>−ε</sup></p>
+<p>With positive supply elasticity η and demand elasticity ε, the left side rises and the right side falls with <i>p</i>. A bisection search finds the unique clearing price. At <i>p = 1</i>, the price cut needed to restore total volume is <i>1 − (1 + ℓU/J)<sup>−1/ε</sup></i>. A larger cut can draw sales away from other markets as the price rises.</p>
+<p>Observed quantities calibrate the starting point. Product grades, available fibre, domestic sales and fixed entry costs are outside this one-period model. It does not estimate the cost of delivering the price cut, profitability or welfare. Replacing volume alone cannot justify a grant.</p></details>
+</section>
+<section class="chapter" id="evidence">
+<div class="intro"><p class="eyebrow">03 / A check against history</p><h2>Give the model the actual drop.</h2>
+<p>In 2025, U.S. shipments fell by 1.51 million m³. Given that loss alone, the model predicts an extra 666,000 m³ sold elsewhere. Instead, those exports fell by 121,000 m³.</p>
+<p>Changing the elasticities changes the size of the prediction. With positive elasticities and everything else fixed, it can never reverse the sign. Falling export supply or weaker demand abroad could move both series down together.</p>
+<p><strong>What would help distinguish them?</strong> Track mill output and closures alongside foreign construction starts, orders by grade and freight costs.</p></div>
+<figure><h3>Sales outside the U.S.</h3><p class="note">Annual change · million m³</p>
+<div class="legend"><span class="sim">Model</span><span class="obs">Observed</span></div><div id="replay"></div>
+<figcaption>For each decline, start with the preceding year’s volumes and impose the observed U.S. loss. The model fixes supply elasticity at 1, demand elasticity at 3 and the Japan price cut at zero. This exercise uses information from the year being explained.</figcaption>
+<details><summary>Read the underlying values</summary><div id="records"></div></details>
+</figure>
+</section>
+<section class="inverse">
+<div class="intro"><p class="eyebrow">A missing piece · 2025</p><h2>Two stories fit exactly.</h2>
+<p>Suppose mills became less able to supply lumber. Or suppose demand outside the U.S. weakened. Both stories can match the observed volumes at different prices. The missing observation is a comparable mill price for the same grade.</p></div>
+<figure><h3>What else would have to change?</h3>
+<label for="price">Assumed change in mill price <output for="price"></output></label>
+<input type="range" id="price" min="0" max="100" step="1" value="50">
+<div class="edges"><span>Supply fixed</span><span>Demand fixed</span></div>
+<div id="implied" aria-live="polite"></div>
+<figcaption>Slide between the two explanations. Each combination exactly fits 2025 total and non-U.S. volumes. A shift measures the change in quantity offered or wanted at the same price.</figcaption>
+<details><summary>Recover the two shifts</summary>
+<p>Hold supply elasticity at 1 and demand elasticity at 3, with no Japan price cut. Relative to 2024, total volume was 0.8798 and non-U.S. volume was 0.9614. At price index <i>p</i>, the supply multiplier must be <i>0.8798/p</i> and the non-U.S. demand multiplier must be <i>0.9614 p³</i>, using unrounded ratios in the calculation.</p>
+<p>At one endpoint, demand shifts down 34.5% with supply unchanged. At the other, supply shifts down 13.2% with demand unchanged. The slider spans cases in which neither curve shifts outward. It cannot establish which mechanism occurred.</p></details>
+</figure></section>
+<section class="chapter" id="policy"><div class="intro"><p class="eyebrow">04 / Difference-in-differences</p><h2>Did market access matter?</h2>
+<p>One policy change offers a comparison. From November 2017, certain certified lumber from Nova Scotia qualified for an Atlantic exclusion from U.S. duties. New Brunswick and B.C. were outside that exclusion.</p>
+<p>Compare how U.S. shipments grew in Nova Scotia with how they grew elsewhere. A causal interpretation would require comparable growth without the exclusion. Competition for the same customers, shifts in timber supply and certification rules all complicate that assumption.</p>
+<p><a href="https://www.international.gc.ca/controls-controles/softwood-bois_oeuvre/other-autres/faq.aspx?lang=eng">Read the Atlantic exclusion rules ↗</a></p></div>
+<figure><h3>Change the comparison province</h3>
+<div class="tools"><label for="province">Compare Nova Scotia with</label><select id="province"><option value="NB">New Brunswick</option><option value="BC">British Columbia</option></select></div>
+<p class="note">U.S.-bound shipment volume · 2014–15 geometric mean = 100</p><div id="relative"></div>
+<div id="estimate" aria-live="polite"></div>
+<figcaption>Use the dropdown to switch provinces. The shaded transition covers the petition and provisional measures. We omit 2016–17 from the comparison. The later period covers 2018–19, the first two full years under the new regime.</figcaption>
+<details><summary>Check the calculation and the earlier comparison</summary><div id="did-detail"></div></details>
+</figure></section>
+<section class="chapter" id="synthetic"><div class="intro"><p class="eyebrow">04 continued / Synthetic DiD</p><h2>Remove one province. The sign changes.</h2>
+<p>A second comparison uses seven provinces. The method gives more weight to those that follow Nova Scotia’s earlier path and to earlier quarters that resemble the later period for the comparison provinces.</p>
+<p>On the same quarterly data, equal weights give a relative gap of <strong>+11.0%</strong>. Synthetic weights give <strong>+18.7%</strong>. Leave Saskatchewan out and refit both sets of weights. The gap falls to <strong>−0.8%</strong>.</p>
+<p>There is also a <strong>−10.8%</strong> gap when the method treats 2014–15 as if the change had happened then. That instability makes the headline estimate a poor basis for predicting what a particular policy would deliver.</p></div>
+<figure><h3>How the relative gap moves</h3><p class="note">Nova Scotia versus a weighted comparison · percent</p>
+<div id="sensitivity"></div><div id="sensitivity-note" aria-live="polite"></div>
+<figcaption>Choose a row to see the result. We fit the model again after each omission. Each dot is one specification. The spread shows sensitivity to research choices.</figcaption>
+<details><summary>Why can a province with zero weight matter?</summary>
+<p>Saskatchewan gets zero direct weight, yet its observations enter the calculation of time weights and the penalty. The main comparison concentrates its earlier weight on just two quarters, 2010 Q4 and 2015 Q1. This makes it sensitive to seasonality and unusual observations.</p>
+<p>We use quarterly log volumes from 2010–15 and 2018–19. The earlier placebo fits 2010–13 and compares 2014–15. The annual comparison above has different dates and aggregation. <a href="https://github.com/vaguiarl/econ342-codex-labs/blob/main/docs/showcase/research/synthetic.md">Read the method and all checks ↗</a></p></details></figure></section>
+<section id="design" class="chapter"><div class="intro"><p class="eyebrow">05 / The next decision</p><h2>What would a pilot have to prove?</h2>
+<p>Start with a specific buyer and a specific grade of lumber. Ask for the building specification, a comparable bid and a reason the order would change. A signed contract is useful evidence. A repeat purchase at a positive incremental margin is stronger.</p>
+<p>Where eligible opportunities outnumber places, randomly phase in assistance across independent buyer groups. Track both groups for the same 12 months, including buyers who never order. Compare additional margin per group after displaced orders and program costs. Record shared suppliers so spillovers can be checked.</p></div>
+<div class="other"><h3>The same question appears in two other projects.</h3>
+<p><a href="../projects/apparel-tariffs/#slide=9">Apparel tariffs →</a> If the tariff falls, who gets the saving? Compare retail prices for similar garments with and without a change in duties actually paid.</p>
+<p><a href="../projects/quebec-ai-electricity/#slide=9">Québec computing →</a> Would the facility open anyway? A cheaper power contract may move money to the operator while capacity stays exactly the same.</p>
+<p>The common test is what changes because of the decision. The right units here are household savings, retained local benefits and extra mill earnings. Each needs its own comparison.</p></div></section>
+<section class="sources"><h2>Data and replication</h2>
+<div><p>All shipment volumes come from the December 2026 vintage of the <a href="https://open.canada.ca/data/en/dataset/ca3ad618-b023-4f22-b3f2-e9de1bee92d3">BC Stats softwood lumber series</a>, adapted from Statistics Canada. The annual record uses 2010–2025, the last 16 complete calendar years in the workbook. Contains information licensed under the <a href="https://www2.gov.bc.ca/gov/content?id=A519A56BC2BF44E4A008B33FCF527F61">Open Government Licence – British Columbia</a>.</p>
+<p>The workbook labels its series 440710. Coverage across product code revisions and correspondence to the legal duty scope remain uncertain. The province and destination sheets disagree on B.C.’s 2019 U.S. exports by 169,957 m³. The analysis keeps each comparison within its own sheet and reports the sensitivity.</p>
+<p><a href="markets.csv" download>Annual markets CSV ↓</a> · <a href="quarters.csv" download>Quarterly provinces CSV ↓</a> · <a href="https://github.com/vaguiarl/econ342-codex-labs/tree/main/docs/showcase/research">Code, checks and source notes ↗</a></p>
+<p>See the <a href="https://www.international.gc.ca/controls-controles/softwood-bois_oeuvre/recent.aspx?lang=eng">policy chronology</a> and <a href="https://doi.org/10.1257/aer.20190159">Arkhangelsky and coauthors on synthetic DiD</a>. A <a href="calendar-check.json">Lean calendar check</a> verifies eligible years and comparison links under the declared timing assumptions. Parallel trends and causality remain open questions.</p>
+<p><a href="../">Back to the five student projects →</a></p></div></section>
+</main>
+<footer class="foot wrap"><p>Simon Fraser University · Department of Economics<br>ECON 342 with Victor Aguiar · Fall 2026</p>
+<p>Students retain copyright in their work. Each team agreed to share its memo and slide summary. Contact the authors for permission to reuse their material.</p>
+<a href="../../#lecture-slides">Lecture access ↗</a></footer></body></html>
