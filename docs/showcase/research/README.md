@@ -1,6 +1,6 @@
 # Where did the lumber go?
 
-[Read the illustrated course analysis](https://vaguiarl.github.io/econ342-codex-labs/showcase/research/). This extension is separate from the five student memos. Three projects share a lumber question, and two apply related reasoning to clothing prices and power for computing. Their data overlap, their outcomes differ and their scenarios lack independent sampling errors. We compare the magnitudes using a common denominator where possible. There is no pooled policy estimate.
+[Read the illustrated course analysis](https://vaguiarl.github.io/econ342-codex-labs/showcase/research/). This extension compares the three student memos about Japan and B.C. lumber. A separate [student memo on China and the EU](../projects/overseas-markets/) asks how additional sales and redirected orders affect risk. The other two memos examine clothing prices and power for computing. Their data overlap, their outcomes differ and their scenarios lack independent sampling errors. We compare the magnitudes using a common denominator where possible. There is no pooled policy estimate.
 
 ## Reproduce the analysis
 

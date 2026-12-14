@@ -113,6 +113,58 @@
       ).join(""),
     "The combined length of both colours shows total export volume. The U.S. share rose as other shipments fell faster.")
   }
+  if (project === "overseas-markets") {
+    const million = x => dollars(x, 1) + "m"
+    install(3, "Growth in Canadian export revenue", i => {
+      const [goods, wood] = [[37, -14], [57.4, -73.4], [76.5, 5.1]][i]
+      const label = x => signed(x) + number(Math.abs(x), 1) + "%"
+      return diverging("All merchandise", label(goods), goods, 80) +
+             diverging("Softwood lumber", label(wood), wood, 80)
+    }, "2017 to 2025, in current Canadian dollars. The centre line marks zero growth.",
+    [["Destination", 0, 2, 1, 1, i => ["U.S.", "China", "EU27"][i]]])
+
+    install(4, "Exports to China, 2017 to 2025", () =>
+      legend(key("teal", "Mineral fuels"), key("gold", "Ores")) +
+      row("Combined gain", "+C$14.53bn", [[9.05, "teal"], [5.48, "gold"]], 15) +
+      row("Net gain across all goods", "+C$12.55bn", [[12.55, "ink"]], 15) +
+      headline("−C$1.98bn", "net change in all other goods"),
+    "The other industries together offset part of the gain in fuels and ores.")
+
+    install(6, "Share of the U.S. shortfall covered", year => {
+      const [goods, wood] = year === 2017 ? [58.1, 77.4] : [70.8, 30.5]
+      return row("All merchandise", percent(goods), [[goods, "ink"]], 100) +
+        row("Softwood lumber", percent(wood), [[wood, "teal"]], 100)
+    }, "A full bar covers the entire loss. Switch years to change only the starting sales mix.",
+    [["Export base", 2017, 2025, 2025, 8, String]])
+
+    install(7, "How much of the order is redirected?", share => {
+      const switched = 204.8 * share / 100
+      const extra = 204.8 - switched
+      const saved = switched * .1
+      return headline(million(extra + saved), "extra revenue in a downturn") +
+        row("New production", million(extra), [[extra, "teal"]], 204.8) +
+        row("U.S. loss avoided", million(saved), [[saved, "gold"]], 204.8) +
+        '<div class="df-line"><span>U.S. loss still faced</span><b>' + million(672.5 - saved) + '</b></div>'
+    }, "At 0%, mills produce the whole order in an extra shift. At 100%, they switch buyers for the entire order. The new buyer keeps buying. Figures exclude costs.",
+    [["Share redirected", 0, 100, 100, 5, percent]])
+
+    install(8, "What accounts for the volume decline?", () =>
+      row("China’s imports from Canada", "100% of decline", [[38, "gold"], [62, "teal"]], 100) +
+      legend(key("gold", "38% · smaller market"), key("teal", "62% · lost share")) +
+      row("Canada’s share in 2017", "20.0%", [[20, "ink"]], 25) +
+      row("Canada’s share in 2025", "7.9%", [[7.9, "ink"]], 25),
+    "The upper bar divides the decline into two parts. The lower bars show Canada’s share of China’s softwood imports on a 0–25% scale.")
+
+    install(10, "When does the route pay for itself?", (cost, loss) => {
+      const threshold = 100 * cost / loss
+      return headline(number(threshold, 1) + "%", "break-even chance of a downturn each year") +
+        row("Annual cost per dollar", cost + "¢", [[cost, "gold"]], 20) +
+        row("Loss avoided in a downturn", loss + "¢", [[loss, "teal"]], 20)
+    }, "Divide annual cost by the loss avoided. Below that probability, expected protection falls short of the cost.",
+    [["Annual cost per dollar", 0.5, 5, 1, 0.5, x => x + "¢"],
+     ["Fall in U.S. receipts", 5, 20, 10, 1, percent]])
+  }
+
   if (project === "apparel-tariffs") {
     install(4, "Border price for one garment", () =>
       legend(key("teal", "Customs value"), key("gold", "Duty")) +

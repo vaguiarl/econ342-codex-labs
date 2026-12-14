@@ -42,6 +42,8 @@ h2{font-size:clamp(2.15rem,4.6vw,4rem)}
 .art{overflow:hidden;width:100%;display:block}
 .art img{transition:transform .36s ease}
 .story:hover .art img{transform:scale(1.035)}
+.stories>.feature{grid-column:1/-1}
+@media(min-width:761px){.stories>.feature{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:1rem 3rem}.stories>.feature .eyebrow{grid-column:1/-1}.stories>.feature h3{grid-row:2/4;align-self:center}.stories>.feature a{grid-column:2}}
 .feature{background:var(--deep);color:var(--paper);padding:clamp(1.35rem,2.2vw,2.1rem);display:flex;flex-direction:column;align-items:flex-start;gap:1.3rem}
 .feature h3{font-size:clamp(2rem,3.8vw,3.6rem)}
 .feature a,.feature .eyebrow,.feature em,.feature a:hover{color:#ffcf75}
